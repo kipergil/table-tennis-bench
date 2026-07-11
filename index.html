@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TT Bench — Table Tennis Equipment Benchmark</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vue/3.4.21/vue.global.prod.min.js"></script>
+<!-- Google Tag Manager — replace GTM-XXXXXXX with your container ID -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';
+  j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-XXXXXXX');
+</script>
+<!-- End Google Tag Manager -->
+<style>
+  :root {
+    --bg: #fbfaf7;          /* clear off-white page */
+    --card: #ffffff;        /* white cards */
+    --black: #1b1c1a;       /* near-black text */
+    --muted: #4f544f;       /* high-contrast muted text */
+    --border: #d9d6cc;      /* light borders */
+    --border-strong: #767b76;
+    --track: #e9e7df;       /* bar tracks */
+    --green: #0d6b50;       /* table green accent */
+    --red: #c2201f;         /* rubber red accent */
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+  body {
+    background: var(--bg);
+    color: var(--black);
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    min-height: 100vh;
+  }
+  button { font: inherit; cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+  header {
+    border-bottom: 3px solid var(--red);
+    background: #ffffff;
+    padding: 20px 0 16px;
+  }
+  .eyebrow {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  h1 {
+    font-family: "Saira Condensed", sans-serif;
+    font-weight: 800;
+    font-size: clamp(32px, 6vw, 52px);
+    line-height: 1;
+    text-transform: uppercase;
+    color: var(--black);
+    margin: 6px 0 4px;
+  }
+  h1 .ball-dot { display:inline-block; width:0.48em; height:0.48em; background:var(--red); border-radius:50%; margin-left:6px; }
+  .sub { color: var(--muted); max-width: 64ch; font-size: 15px; }
+
+  /* category tabs */
+  .tabs {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: #ffffff;
+    border-bottom: 2px solid var(--border);
+  }
+  .tabs-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 10px 12px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .tabs-inner::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto;
+    background: #ffffff;
+    border: 2px solid var(--border-strong);
+    color: var(--black);
+    font-family: "Saira Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 9px 16px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .tab .n {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    vertical-align: super;
+    margin-left: 3px;
+    color: var(--muted);
+  }
+  .tab.active { color: #fff; background: var(--black); border-color: var(--black); }
+  .tab.active .n { color: #d7d7d7; }
+
+  /* controls */
+  .controls {
+    max-width: 1100px;
+    margin: 16px auto 0;
+    padding: 0 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+  }
+  .search {
+    flex: 1 1 200px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    border: 2px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-size: 15px;
+  }
+  .search input {
+    flex: 1; background: transparent; border: none; color: var(--black);
+    font: inherit; outline: none; min-width: 0;
+  }
+  .search input::placeholder { color: var(--muted); }
+  .search .clear-btn {
+    background: transparent; border: none; color: var(--muted);
+    font-size: 18px; line-height: 1; padding: 2px 6px;
+  }
+  select {
+    background: #ffffff; color: var(--black);
+    border: 2px solid var(--border-strong); border-radius: 999px;
+    padding: 8px 14px; font: inherit; font-size: 15px; max-width: 100%;
+  }
+  .filterbar {
+    max-width: 1100px;
+    margin: 10px auto 0;
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .chip-group {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    align-items: center;
+  }
+  .chip-group::-webkit-scrollbar { display: none; }
+  .chip-group .glabel {
+    flex: 0 0 auto;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-right: 2px;
+  }
+  .chip {
+    flex: 0 0 auto;
+    font-family: "IBM Plex Sans", sans-serif;
+    font-size: 14px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 2px solid var(--border-strong);
+    background: #ffffff;
+    color: var(--black);
+    white-space: nowrap;
+  }
+  .chip.active { background: var(--black); border-color: var(--black); color: #fff; font-weight: 600; }
+  .chip.active::before { content: "✓ "; }
+  .count-line {
+    max-width: 1100px; margin: 12px auto 0; padding: 0 16px;
+    font-family: "IBM Plex Mono", monospace; font-size: 13px; color: var(--muted);
+  }
+
+  /* grid + cards */
+  .grid {
+    max-width: 1100px;
+    margin: 12px auto 130px;
+    padding: 0 16px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 14px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(27,28,26,0.08);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--black);
+  }
+  .card-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+  .brand {
+    font-family: "IBM Plex Mono", monospace; font-size: 12px;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted);
+  }
+  .model {
+    font-family: "Saira Condensed", sans-serif; font-weight: 800;
+    font-size: 23px; text-transform: uppercase; line-height: 1.05; color: var(--black);
+  }
+  .score-ball {
+    flex: 0 0 auto; width: 54px; height: 54px; border-radius: 50%;
+    background: #ffffff;
+    border: 3px solid var(--red);
+    color: var(--black); display: flex; flex-direction: column; align-items: center; justify-content: center;
+    font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 17px; line-height: 1;
+  }
+  .score-ball small { font-size: 8px; font-weight: 400; letter-spacing: 0.08em; color: var(--muted); }
+  .badges { display: flex; gap: 6px; flex-wrap: wrap; }
+  .badge {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px;
+    letter-spacing: 0.06em; text-transform: uppercase;
+    padding: 3px 9px; border-radius: 4px; border: 1.5px solid var(--border-strong); color: var(--black);
+    background: #fff;
+  }
+  .badge.hot { border-color: var(--green); color: var(--green); font-weight: 600; }
+  .spec-rows { display: flex; flex-direction: column; gap: 8px; }
+  .spec-row { display: grid; grid-template-columns: 100px 1fr 50px; gap: 8px; align-items: center; }
+  .spec-label {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px;
+    letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted);
+  }
+  .bar { height: 8px; background: var(--track); border-radius: 4px; overflow: hidden; }
+  .bar-fill { height: 100%; background: var(--green); border-radius: 4px; transition: width 0.4s ease; }
+  .spec-val { font-family: "IBM Plex Mono", monospace; font-size: 12px; text-align: right; color: var(--black); }
+  .features { font-size: 14px; color: #333; }
+  .meta {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    border-top: 1px solid var(--border); padding-top: 12px; margin-top: auto;
+    flex-wrap: wrap;
+  }
+  .price { font-family: "IBM Plex Mono", monospace; font-size: 15px; font-weight: 600; color: var(--black); }
+  .price small { color: var(--muted); font-weight: 400; }
+  .meta-actions { display: flex; gap: 6px; }
+  .details-btn {
+    background: var(--green); border: 2px solid var(--green); color: #fff;
+    border-radius: 6px; padding: 8px 14px;
+    font-size: 14px; font-weight: 600;
+  }
+  .compare-btn {
+    background: #ffffff; border: 2px solid var(--black); color: var(--black);
+    border-radius: 6px; padding: 8px 14px;
+    font-size: 14px; font-weight: 600;
+  }
+  .compare-btn.selected { background: var(--black); color: #fff; }
+  .compare-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .empty {
+    grid-column: 1 / -1; text-align: center; padding: 60px 20px;
+    color: var(--muted); font-size: 15px;
+  }
+
+  /* tray + modals */
+  .tray {
+    position: fixed; left: 0; right: 0; bottom: 0;
+    background: #ffffff; border-top: 3px solid var(--black);
+    padding: 12px 16px; display: flex; gap: 10px; align-items: center;
+    justify-content: center; flex-wrap: wrap; z-index: 40;
+    color: var(--black);
+    box-shadow: 0 -2px 8px rgba(27,28,26,0.12);
+  }
+  .tray .names { font-size: 14px; font-weight: 500; }
+  .tray button.go {
+    background: var(--green); border: 2px solid var(--green); color: #fff; font-weight: 600;
+    padding: 10px 20px; border-radius: 6px; font-size: 15px;
+  }
+  .tray button.go:disabled { opacity: 0.5; cursor: not-allowed; }
+  .tray button.clear {
+    background: #ffffff; border: 2px solid var(--border-strong); color: var(--black);
+    padding: 9px 16px; border-radius: 6px; font-size: 15px;
+  }
+  .overlay {
+    position: fixed; inset: 0; background: rgba(27,28,26,0.55); z-index: 50;
+    display: flex; align-items: flex-start; justify-content: center;
+    padding: 24px 10px; overflow-y: auto;
+  }
+  .compare-panel {
+    background: #ffffff; border: 2px solid var(--black); border-radius: 10px;
+    max-width: 980px; width: 100%; padding: 22px; position: relative;
+    color: var(--black);
+  }
+  .compare-panel h2 {
+    font-family: "Saira Condensed", sans-serif; font-weight: 800; text-transform: uppercase;
+    font-size: 27px; color: var(--black); margin-bottom: 12px;
+  }
+  .close-x {
+    position: absolute; top: 12px; right: 12px;
+    background: #ffffff; border: 2px solid var(--black); color: var(--black);
+    border-radius: 6px; width: 38px; height: 38px; font-size: 18px;
+  }
+  .cmp-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 480px; }
+  table.cmp th, table.cmp td {
+    padding: 9px 12px; text-align: left;
+    border-bottom: 1px solid var(--border); vertical-align: top;
+  }
+  table.cmp th:first-child, table.cmp td:first-child {
+    font-family: "IBM Plex Mono", monospace; font-size: 12px;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted);
+    white-space: nowrap; border-right: 2px solid var(--black);
+    position: sticky; left: 0; background: #ffffff;
+  }
+  table.cmp thead th {
+    font-family: "Saira Condensed", sans-serif; font-weight: 800;
+    text-transform: uppercase; font-size: 17px; color: var(--black);
+  }
+  td.best { color: var(--green); font-weight: 700; }
+  td.best::before { content: "▲ "; }
+
+  /* details modal */
+  .detail-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 10px; }
+  .detail-spec-list { display: flex; flex-direction: column; gap: 7px; margin: 14px 0; }
+  .detail-spec {
+    display: flex; justify-content: space-between; gap: 12px;
+    border-bottom: 1px dashed var(--border); padding-bottom: 6px;
+    font-size: 15px;
+  }
+  .detail-spec .k {
+    font-family: "IBM Plex Mono", monospace; font-size: 12px;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted);
+  }
+  .buy-title {
+    font-family: "Saira Condensed", sans-serif; font-weight: 800;
+    text-transform: uppercase; font-size: 20px; color: var(--black);
+    margin: 18px 0 10px;
+  }
+  .retailers { display: flex; flex-direction: column; gap: 8px; }
+  .retailer {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--bg); border: 1px solid var(--border);
+    border-radius: 8px; padding: 12px 14px;
+  }
+  .retailer .r-name { font-weight: 600; color: var(--black); font-size: 15px; }
+  .retailer .r-region {
+    font-family: "IBM Plex Mono", monospace; font-size: 11px;
+    text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+  }
+  .retailer a {
+    flex: 0 0 auto; background: var(--green); color: #fff; text-decoration: none;
+    border-radius: 6px; padding: 9px 18px;
+    font-size: 14px; font-weight: 600;
+    white-space: nowrap;
+  }
+  .affiliate-note { font-size: 12.5px; color: var(--muted); margin-top: 12px; }
+
+  footer {
+    max-width: 1100px; margin: 0 auto 140px; padding: 0 16px;
+    font-size: 13px; color: var(--muted);
+  }
+  @media (max-width: 520px) {
+    .grid { grid-template-columns: 1fr; }
+    .controls { gap: 8px; }
+    .search { flex: 1 1 auto; padding: 7px 12px; font-size: 14px; }
+    .search input { font-size: 14px; }
+    select { flex: 1 1 auto; padding: 7px 10px; font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<div id="app">
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Benchmark · {{ totalItems }} products · 6 categories · updated Jul 2026</div>
+      <h1>TT Bench<span class="ball-dot" aria-hidden="true"></span></h1>
+      <p class="sub">Search, filter and compare table tennis gear side by side — rubbers, blades, bats, tables, balls and robots. Ratings are normalised to a 10-point scale from community databases and reviews; prices are approximate street prices in USD.</p>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Equipment categories">
+    <div class="tabs-inner" role="tablist">
+      <button v-for="(cat, key) in cats" :key="key"
+        class="tab" :class="{active: activeCat === key}"
+        role="tab" :aria-selected="activeCat === key"
+        @click="switchCat(key)">
+        {{ cat.label }}<span class="n">{{ cat.items.length }}</span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="controls">
+    <div class="search">
+      <span aria-hidden="true">🔍</span>
+      <input v-model="query" type="search" :placeholder="'Search ' + cat.label.toLowerCase() + '…'" aria-label="Search products">
+      <button v-if="query" class="clear-btn" @click="query=''" aria-label="Clear search">✕</button>
+    </div>
+    <select v-model="sortBy" aria-label="Sort products">
+      <option value="score">Sort: Bench score</option>
+      <option value="priceAsc">Sort: Price (low → high)</option>
+      <option value="priceDesc">Sort: Price (high → low)</option>
+      <option value="name">Sort: Name (A–Z)</option>
+    </select>
+  </div>
+
+  <div class="filterbar">
+    <div v-for="fg in cat.filters" :key="fg.key" class="chip-group" role="group" :aria-label="fg.label">
+      <span class="glabel">{{ fg.label }}</span>
+      <button class="chip" :class="{active: !filters[fg.key]}" @click="setFilter(fg.key, null)">All</button>
+      <button v-for="opt in fg.options" :key="opt" class="chip"
+        :class="{active: filters[fg.key] === opt}"
+        @click="setFilter(fg.key, opt)">{{ opt }}</button>
+    </div>
+  </div>
+
+  <div class="count-line">{{ filtered.length }} / {{ cat.items.length }} shown</div>
+
+  <main class="grid">
+    <article v-for="r in filtered" :key="r.id" class="card">
+      <div class="card-top">
+        <div>
+          <div class="brand">{{ r.brand }}</div>
+          <div class="model">{{ r.model }}</div>
+        </div>
+        <div class="score-ball" :title="'Bench score ' + r.score + '/100'">{{ r.score }}<small>SCORE</small></div>
+      </div>
+      <div class="badges">
+        <span v-for="(b, i) in itemBadges(r)" :key="b" class="badge" :class="{hot: i === 0}">{{ b }}</span>
+      </div>
+      <div class="spec-rows">
+        <div v-for="s in cat.specs" :key="s.key" class="spec-row">
+          <span class="spec-label">{{ s.label }}</span>
+          <div class="bar"><div class="bar-fill" :style="{width: pct(r[s.key], s.max)}"></div></div>
+          <span class="spec-val">{{ fmtSpec(r[s.key], s) }}</span>
+        </div>
+      </div>
+      <p class="features">{{ r.notes }}</p>
+      <div class="meta">
+        <div class="price">~${{ r.price.toLocaleString() }} <small>{{ cat.priceUnit || 'USD' }}</small></div>
+        <div class="meta-actions">
+          <button class="details-btn" @click="openDetail(r)">Details</button>
+          <button class="compare-btn"
+            :class="{selected: isSelected(r.id)}"
+            @click="toggleCompare(r.id)"
+            :disabled="!isSelected(r.id) && selected.length >= 3">
+            {{ isSelected(r.id) ? '✓' : '+ Compare' }}
+          </button>
+        </div>
+      </div>
+    </article>
+    <div v-if="filtered.length === 0" class="empty">No products match. Try clearing a filter or shortening your search.</div>
+  </main>
+
+  <footer>
+    Ratings are editorial estimates normalised from community databases (Revspin), specialist reviews (TableTennisDaily, Racket Insight, PingSunday, Expert Table Tennis) and manufacturer specs, compiled Jul 2026. Verify current specs and prices with retailers (UK: Bribar, TableTennis11) before buying. Bench score is a weighted composite per category, not an official rating.
+  </footer>
+
+  <div v-if="selected.length > 0 && !showCompare" class="tray">
+    <span class="names">{{ selectedItems.map(r => r.model).join(' · ') }} ({{ selected.length }}/3)</span>
+    <button class="go" @click="showCompare = true" :disabled="selected.length < 2">Compare</button>
+    <button class="clear" @click="selected = []">Clear</button>
+  </div>
+
+  <div v-if="showCompare" class="overlay" @click.self="showCompare = false">
+    <div class="compare-panel" role="dialog" aria-modal="true" aria-label="Comparison table">
+      <button class="close-x" @click="showCompare = false" aria-label="Close comparison">✕</button>
+      <h2>Head to head — {{ cat.label }}</h2>
+      <div class="cmp-table-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th></th><th v-for="r in selectedItems" :key="r.id">{{ r.brand }} {{ r.model }}</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Bench score</td>
+              <td v-for="r in selectedItems" :key="r.id" :class="{best: isBestHigh(r, 'score')}">{{ r.score }}/100</td>
+            </tr>
+            <tr>
+              <td>Price (approx)</td>
+              <td v-for="r in selectedItems" :key="r.id" :class="{best: isBestLow(r, 'price')}">${{ r.price.toLocaleString() }}</td>
+            </tr>
+            <tr v-for="s in cat.specs" :key="s.key">
+              <td>{{ s.label }}</td>
+              <td v-for="r in selectedItems" :key="r.id" :class="{best: isBestHigh(r, s.key)}">{{ fmtSpec(r[s.key], s) }}</td>
+            </tr>
+            <tr v-for="e in cat.extra" :key="e.key">
+              <td>{{ e.label }}</td>
+              <td v-for="r in selectedItems" :key="r.id">{{ r[e.key] }}</td>
+            </tr>
+            <tr>
+              <td>Notes</td>
+              <td v-for="r in selectedItems" :key="r.id">{{ r.notes }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div v-if="detailItem" class="overlay" @click.self="detailItem = null">
+    <div class="compare-panel" role="dialog" aria-modal="true" :aria-label="detailItem.brand + ' ' + detailItem.model + ' details'">
+      <button class="close-x" @click="detailItem = null" aria-label="Close details">✕</button>
+      <div class="detail-head">
+        <div>
+          <div class="brand">{{ detailItem.brand }}</div>
+          <h2>{{ detailItem.model }}</h2>
+          <div class="badges" style="margin-top:6px">
+            <span v-for="(b, i) in itemBadges(detailItem)" :key="b" class="badge" :class="{hot: i === 0}">{{ b }}</span>
+          </div>
+        </div>
+        <div class="score-ball">{{ detailItem.score }}<small>SCORE</small></div>
+      </div>
+
+      <div class="detail-spec-list">
+        <div v-for="s in cat.specs" :key="s.key" class="detail-spec">
+          <span class="k">{{ s.label }}</span><span>{{ fmtSpec(detailItem[s.key], s) }}</span>
+        </div>
+        <div v-for="e in cat.extra" :key="e.key" class="detail-spec">
+          <span class="k">{{ e.label }}</span><span>{{ detailItem[e.key] }}</span>
+        </div>
+        <div class="detail-spec">
+          <span class="k">Approx. price</span><span>${{ detailItem.price.toLocaleString() }} {{ cat.priceUnit || 'USD' }}</span>
+        </div>
+      </div>
+      <p class="features">{{ detailItem.notes }}</p>
+
+      <template v-if="detailLinks.length > 0">
+        <div class="buy-title">Where to buy — {{ detailLinks.length }} verified seller{{ detailLinks.length > 1 ? 's' : '' }}</div>
+        <div class="retailers">
+          <div v-for="link in detailLinks" :key="link.url" class="retailer">
+            <div>
+              <div class="r-name">{{ link.name }}</div>
+              <div class="r-region">{{ link.region }}</div>
+            </div>
+            <a :href="buildLink(link, detailItem)" target="_blank" rel="noopener sponsored"
+               @click="trackClick(link, detailItem)">Shop →</a>
+          </div>
+        </div>
+        <p class="affiliate-note">Links go to verified product pages and carry UTM + affiliate tracking parameters. As an affiliate, this site may earn a commission on qualifying purchases at no extra cost to you.</p>
+      </template>
+    </div>
+  </div>
+</div>
+
+<script>
+const { createApp, ref, computed } = Vue;
+
+/* ============ DATA ============ */
+/* Ratings normalised to /10 from Revspin community averages, specialist reviews
+   and manufacturer specs. Prices = approx street USD, Jul 2026. */
+
+const RUBBERS = [
+  { id:'ten05', brand:'Butterfly', model:'Tenergy 05', type:'Tensor', speed:9.3, spin:9.5, control:8.7, durability:6.5, hardness:'Medium-hard (36°)', throw:'High', side:'Both', level:'Advanced', price:80, notes:'The benchmark tensor since 2008. Huge topspin arc; still the most popular rubber ever, but pricey and wears fairly fast.' },
+  { id:'dig05', brand:'Butterfly', model:'Dignics 05', type:'Tensor', speed:9.5, spin:9.6, control:8.8, durability:7.5, hardness:'Hard (40°)', throw:'High', side:'Both', level:'Advanced', price:105, notes:'Tenergy evolved: Spring Sponge X gives more gears and better durability. Merciless for weaker technique.' },
+  { id:'dig09c', brand:'Butterfly', model:'Dignics 09C', type:'Hybrid', speed:9.2, spin:9.7, control:8.9, durability:7.5, hardness:'Hard (44°)', throw:'Medium-high', side:'Forehand', level:'Advanced', price:105, notes:'Tacky topsheet + tensor sponge. Used by many pros; devastating serves and opening loops.' },
+  { id:'zyre03', brand:'Butterfly', model:'Zyre-03', type:'Hybrid', speed:9.4, spin:9.3, control:9.0, durability:7.5, hardness:'Hard', throw:'Medium', side:'Both', level:'Advanced', price:120, notes:'The most talked-about 2025 release. Lifts backspin effortlessly and stays stable in fast rallies; Butterfly\'s priciest rubber yet.' },
+  { id:'gla09c', brand:'Butterfly', model:'Glayzer 09C', type:'Hybrid', speed:8.7, spin:9.2, control:9.0, durability:7.5, hardness:'Medium-hard', throw:'Medium-high', side:'Both', level:'Intermediate', price:55, notes:'Budget route into the 09C feel. Excellent spin-to-price ratio for developing loopers.' },
+  { id:'rozena', brand:'Butterfly', model:'Rozena', type:'Tensor', speed:8.8, spin:8.9, control:9.1, durability:7.0, hardness:'Medium (35°)', throw:'Medium-high', side:'Both', level:'Intermediate', price:55, notes:'Forgiving "tolerance" tensor — Tenergy-lite with a wider sweet spot. Great first serious rubber.' },
+  { id:'mxp', brand:'Tibhar', model:'Evolution MX-P', type:'Tensor', speed:9.4, spin:9.2, control:8.6, durability:6.5, hardness:'Medium-hard (47.5° ESN)', throw:'Medium-high', side:'Both', level:'Advanced', price:55, notes:'The classic Tenergy alternative at two-thirds of the price. Very fast; softens noticeably with wear.' },
+  { id:'k3', brand:'Tibhar', model:'Hybrid K3', type:'Hybrid', speed:9.0, spin:9.6, control:8.7, durability:8.0, hardness:'Hard (53°)', throw:'Medium', side:'Forehand', level:'Advanced', price:70, notes:'Pro-grade grippy hybrid with serious power on full strokes. Needs a strong swing to unlock.' },
+  { id:'h3neo', brand:'DHS', model:'Hurricane 3 Neo', type:'Tacky', speed:8.3, spin:9.6, control:8.8, durability:8.5, hardness:'Hard (39–40°)', throw:'Medium', side:'Forehand', level:'Advanced', price:25, notes:'The Chinese national forehand. Unmatched spin on serves and loops but demands full-body technique.' },
+  { id:'h3com', brand:'DHS', model:'Hurricane 3 (Commercial)', type:'Tacky', speed:7.8, spin:9.4, control:8.9, durability:8.5, hardness:'Hard (39–41°)', throw:'Medium', side:'Forehand', level:'Intermediate', price:18, notes:'Cheapest route into tacky Chinese rubber. Slow unless boosted; superb for learning spin.' },
+  { id:'om8pro', brand:'Xiom', model:'Omega 8 Pro', type:'Hybrid', speed:9.2, spin:9.3, control:8.8, durability:7.5, hardness:'Medium-hard (~55° Xiom)', throw:'Medium-high', side:'Both', level:'Advanced', price:65, notes:'2025 hybrid hit — like a lighter, easier-to-swing Jekyll & Hyde C55. Works on backhand too.' },
+  { id:'vegaeu', brand:'Xiom', model:'Vega Europe', type:'Tensor', speed:8.4, spin:8.7, control:9.2, durability:7.0, hardness:'Soft (42.5° ESN)', throw:'Medium-high', side:'Both', level:'Beginner', price:40, notes:'The default first tensor for a decade. Soft, forgiving, spinny — ideal step up from pre-made bats.' },
+  { id:'rakza7', brand:'Yasaka', model:'Rakza 7', type:'Tensor', speed:8.9, spin:9.1, control:8.9, durability:8.0, hardness:'Medium-hard', throw:'Medium-high', side:'Both', level:'Intermediate', price:45, notes:'Durable all-round tensor with a loyal following. Excellent value workhorse for club players.' },
+  { id:'rakzaz', brand:'Yasaka', model:'Rakza Z', type:'Hybrid', speed:8.8, spin:9.4, control:8.8, durability:8.0, hardness:'Hard (50°)', throw:'Medium', side:'Forehand', level:'Advanced', price:55, notes:'Simple, reliable hybrid — tacky grip without extreme hardness. Easy transition from tensors.' },
+  { id:'fastg1', brand:'Nittaku', model:'Fastarc G-1', type:'Tensor', speed:9.1, spin:9.3, control:8.8, durability:8.5, hardness:'Medium-hard (47.5°)', throw:'Medium-high', side:'Both', level:'Intermediate', price:55, notes:'Japan\'s club favourite. Balanced power/arc and famously long-lasting topsheet.' },
+  { id:'bfm1', brand:'Donic', model:'Bluefire M1', type:'Tensor', speed:9.2, spin:9.2, control:8.5, durability:6.5, hardness:'Medium-hard (47.5°)', throw:'High', side:'Both', level:'Advanced', price:50, notes:'Built-in speed-glue effect with a big arc. Loud, fast and fun; wears quicker than most.' },
+  { id:'dnaxh', brand:'Stiga', model:'DNA Hybrid XH', type:'Hybrid', speed:9.0, spin:9.4, control:8.7, durability:8.0, hardness:'Extra hard (55°)', throw:'Medium', side:'Forehand', level:'Advanced', price:60, notes:'European-made hybrid used by Stiga pros; safe pick if you want ESN feel with tack.' },
+  { id:'gearhyper', brand:'Sanwei', model:'Gear Hyper', type:'Hybrid', speed:8.7, spin:9.2, control:9.0, durability:8.5, hardness:'37–39° options', throw:'Medium', side:'Both', level:'Intermediate', price:25, notes:'2026\'s value sensation — Chinese-grip topsheet on an ESN-like sponge for $25. Works both wings.' },
+  { id:'bigdipper', brand:'Yinhe', model:'Big Dipper 5', type:'Tacky', speed:8.5, spin:9.3, control:8.7, durability:8.0, hardness:'Hard', throw:'Medium', side:'Forehand', level:'Intermediate', price:22, notes:'Tacky topsheet with a pre-tuned springy sponge — Chinese spin with usable catapult, at a bargain price.' },
+  { id:'dynagr', brand:'JOOLA', model:'Dynaryz AGR', type:'Tensor', speed:9.3, spin:9.2, control:8.6, durability:7.5, hardness:'Hard (50°)', throw:'Medium-high', side:'Both', level:'Advanced', price:70, notes:'Thick-sponge, thin-topsheet design that\'s a dream to topspin with. Fast but not wild.' }
+];
+
+const BLADES = [
+  { id:'viscaria', brand:'Butterfly', model:'Viscaria', comp:'ALC (outer)', plies:'5+2', speed:9.2, control:8.5, weight:'~87 g', cls:'OFF', level:'Advanced', price:200, notes:'The most famous blade in the world (Zhang Jike, Fan Zhendong lineage). Crisp ALC feel, superb for modern looping.' },
+  { id:'tballc', brand:'Butterfly', model:'Timo Boll ALC', comp:'ALC (outer)', plies:'5+2', speed:9.0, control:8.7, weight:'~86 g', cls:'OFF', level:'Advanced', price:180, notes:'Viscaria\'s slightly softer sibling, tuned for European looping. A decade-plus best-seller.' },
+  { id:'zjalc', brand:'Butterfly', model:'Zhang Jike ALC', comp:'ALC (outer)', plies:'5+2', speed:9.1, control:8.5, weight:'~88 g', cls:'OFF', level:'Advanced', price:180, notes:'Same family as Viscaria with a marginally larger head. Punchy and direct.' },
+  { id:'innerforce', brand:'Butterfly', model:'Innerforce Layer ALC', comp:'ALC (inner)', plies:'5+2', speed:8.6, control:9.0, weight:'~86 g', cls:'OFF-', level:'Intermediate', price:170, notes:'Carbon buried under thicker outer wood — wood-like feel with carbon backup on big swings.' },
+  { id:'harimoto', brand:'Butterfly', model:'Harimoto Innerforce ALC', comp:'ALC (inner)', plies:'5+2', speed:8.8, control:8.9, weight:'~89 g', cls:'OFF', level:'Advanced', price:190, notes:'Harimoto\'s inner-carbon weapon; slightly bigger sweet spot than the standard Innerforce.' },
+  { id:'primorac', brand:'Butterfly', model:'Primorac', comp:'All-wood', plies:'5', speed:7.8, control:9.2, weight:'~85 g', cls:'ALL+', level:'Intermediate', price:90, notes:'Legendary 5-ply that keeps the ball on the racket longer for feel and control.' },
+  { id:'korbel', brand:'Butterfly', model:'Petr Korbel', comp:'All-wood', plies:'5', speed:8.2, control:8.9, weight:'~88 g', cls:'OFF-', level:'Intermediate', price:60, notes:'The classic 5-ply looping blade — Harimoto famously used it for years growing up.' },
+  { id:'clipper', brand:'Stiga', model:'Clipper Wood', comp:'All-wood', plies:'7', speed:8.6, control:8.6, weight:'~92 g', cls:'OFF', level:'Intermediate', price:75, notes:'The definitive 7-ply. Solid, stable hitting platform loved for decades in penhold and shakehand alike.' },
+  { id:'allround', brand:'Stiga', model:'Allround Classic', comp:'All-wood', plies:'5', speed:6.8, control:9.5, weight:'~80 g', cls:'ALL', level:'Beginner', price:45, notes:'The learning blade. Slow enough to build strokes properly; a rite of passage since 1976.' },
+  { id:'infinity', brand:'Stiga', model:'Infinity VPS V', comp:'All-wood', plies:'5', speed:8.4, control:8.8, weight:'~85 g', cls:'OFF', level:'Intermediate', price:60, notes:'Hand-selected veneers with surprising speed for all-wood. Big value at ~$60.' },
+  { id:'cybershape', brand:'Stiga', model:'Cybershape Carbon', comp:'Carbon composite', plies:'5+2', speed:9.0, control:8.4, weight:'~85 g', cls:'OFF', level:'Advanced', price:250, notes:'The hexagonal head made famous by Moregard. Bigger sweet spot up top; polarising but proven at world level.' },
+  { id:'violin', brand:'Nittaku', model:'Violin', comp:'All-wood', plies:'5', speed:8.0, control:9.1, weight:'~85 g', cls:'OFF-', level:'Advanced', price:150, notes:'Built with string-instrument techniques in Japan. Exquisite feel; a connoisseur\'s blade.' },
+  { id:'acoustic', brand:'Nittaku', model:'Acoustic', comp:'All-wood', plies:'5', speed:8.2, control:9.0, weight:'~88 g', cls:'OFF-', level:'Advanced', price:140, notes:'Violin\'s slightly thicker, more stable sibling. Beautiful woody feedback.' },
+  { id:'malin', brand:'Yasaka', model:'Ma Lin Extra Offensive', comp:'All-wood', plies:'5', speed:8.3, control:8.8, weight:'~86 g', cls:'OFF-', level:'Intermediate', price:40, notes:'Iconic budget 5-ply — a touch faster than Yasaka Offensive. Massive bang for buck.' },
+  { id:'swextra', brand:'Yasaka', model:'Sweden Extra', comp:'All-wood', plies:'5', speed:7.6, control:9.2, weight:'~85 g', cls:'ALL+', level:'Beginner', price:35, notes:'Soft, controlled classic that pairs beautifully with tacky or all-round rubbers.' },
+  { id:'hl5', brand:'DHS', model:'Hurricane Long 5', comp:'ALC (outer)', plies:'5+2', speed:9.3, control:8.3, weight:'~90 g', cls:'OFF+', level:'Advanced', price:180, notes:'Ma Long\'s blade. Stiff, powerful, built for Hurricane rubbers and full-power loops.' },
+  { id:'ashwood', brand:'Eastfield', model:'Ashwood', comp:'All-wood', plies:'7', speed:8.4, control:8.9, weight:'~88 g', cls:'OFF-', level:'Intermediate', price:60, notes:'UK indie favourite — 7-ply offensive with lots of feel. Expert Table Tennis\'s long-term pick.' },
+  { id:'fextra', brand:'Sanwei', model:'Fextra 7', comp:'All-wood', plies:'7', speed:8.2, control:8.8, weight:'~89 g', cls:'OFF-', level:'Beginner', price:30, notes:'Clipper-style 7-ply at a third of the price. Startlingly good budget blade. Note: discontinued by Sanwei and succeeded by the Fextra One.' }
+];
+
+const BATS = [
+  { id:'palioexp', brand:'Palio', model:'Expert 3.0', speed:6.0, spin:9.0, control:9.5, ittf:'Yes', level:'Beginner', price:35, notes:'The most recommended beginner bat in the UK. CJ8000 rubbers prioritise spin and control over speed.' },
+  { id:'paliomas', brand:'Palio', model:'Master 3.0', speed:7.0, spin:9.0, control:9.0, ittf:'Yes', level:'Intermediate', price:45, notes:'Step-up from the Expert with more pace while keeping the control-first philosophy.' },
+  { id:'palioleg', brand:'Palio', model:'Legend 3.0', speed:8.0, spin:9.0, control:8.5, ittf:'Yes', level:'Intermediate', price:60, notes:'Top of the Palio trilogy — Hadou rubbers add real attacking speed.' },
+  { id:'stigaproc', brand:'Stiga', model:'Pro Carbon', speed:9.5, spin:9.0, control:8.0, ittf:'Yes', level:'Intermediate', price:60, notes:'Carbon-ply crowd-pleaser. Very fast for a pre-made — fun, but unforgiving for new players.' },
+  { id:'stigaevo', brand:'Stiga', model:'Evolution', speed:8.5, spin:9.0, control:8.5, ittf:'Yes', level:'Beginner', price:45, notes:'Best-selling all-round performance bat in the US; lighter and more controlled than the Pro Carbon.' },
+  { id:'tbcf2000', brand:'Butterfly', model:'Timo Boll CF 2000', speed:8.5, spin:8.5, control:8.5, ittf:'Yes', level:'Intermediate', price:70, notes:'Carbon-fibre pre-made with genuine Butterfly rubbers — closest big-brand feel to a custom bat.' },
+  { id:'jet200', brand:'Killerspin', model:'JET200', speed:6.0, spin:7.0, control:9.5, ittf:'No', level:'Beginner', price:30, notes:'Stylish recreational starter. Control-heavy; great for family/office tables.' },
+  { id:'jet400', brand:'Killerspin', model:'JET400', speed:7.5, spin:8.0, control:8.5, ittf:'Yes', level:'Beginner', price:40, notes:'The sweet spot of the JET range for improving casual players.' },
+  { id:'jet600', brand:'Killerspin', model:'JET600', speed:8.0, spin:8.5, control:8.0, ittf:'Yes', level:'Intermediate', price:60, notes:'Spin-oriented mid-tier JET; popular first "serious" bat in North America.' },
+  { id:'jet800', brand:'Killerspin', model:'JET800', speed:9.0, spin:9.0, control:7.5, ittf:'Yes', level:'Intermediate', price:100, notes:'Carbon flagship of the JET line. Fast and flashy; demands developing technique.' },
+  { id:'joolainf', brand:'JOOLA', model:'Infinity Overdrive', speed:9.5, spin:9.0, control:7.5, ittf:'Yes', level:'Advanced', price:100, notes:'Pre-assembled with Rhyzm-tech rubbers — one of the fastest ready-made bats sold.' },
+  { id:'eastallr', brand:'Eastfield', model:'Allround Professional', speed:7.5, spin:8.5, control:9.0, ittf:'Yes', level:'Intermediate', price:55, notes:'UK-designed custom-quality pre-made: proper blade, proper rubbers, club-ready out of the box.' }
+];
+
+const TABLES = [
+  { id:'cf25', brand:'Butterfly', model:'Centrefold 25', thickness:25, setting:'Indoor', playback:'Yes', ittf:'Yes', sturdiness:9.5, portability:8.5, level:'Club / competition', price:3200, notes:'The tournament workhorse seen at national events worldwide. Superb bounce, effortless one-person folding.' },
+  { id:'europa25', brand:'Butterfly', model:'Europa 25', thickness:25, setting:'Indoor', playback:'Yes', ittf:'Yes', sturdiness:9.0, portability:8.0, level:'Club / competition', price:2100, notes:'Competition bounce at a friendlier price than the Centrefold; a UK league staple.' },
+  { id:'playback19', brand:'Butterfly', model:'Playback Rollaway 19', thickness:19, setting:'Indoor', playback:'Yes', ittf:'No', sturdiness:8.0, portability:8.5, level:'Home', price:1100, notes:'Premium home table with the trusted Butterfly build. 19mm top plays truer than most home boards.' },
+  { id:'inside15', brand:'JOOLA', model:'Inside 15', thickness:15, setting:'Indoor', playback:'Yes', ittf:'No', sturdiness:7.0, portability:9.0, level:'Home', price:450, notes:'America\'s best-selling home table. 10-minute assembly, easy fold — bounce is decent, not club-grade.' },
+  { id:'tour2500', brand:'JOOLA', model:'Tour 2500', thickness:25, setting:'Indoor', playback:'Yes', ittf:'Yes', sturdiness:8.5, portability:8.0, level:'Home / club', price:900, notes:'Cheapest route to a true 25mm competition bounce; the value pick for serious home setups.' },
+  { id:'novadx', brand:'JOOLA', model:'Nova Pro Plus (Outdoor)', thickness:6, setting:'Outdoor', playback:'Yes', ittf:'No', sturdiness:7.5, portability:8.0, level:'Home / garden', price:700, notes:'Aluminium-composite outdoor top that shrugs off weather. Lower bounce than indoor boards, as with all outdoor tables.' },
+  { id:'advantage', brand:'Stiga', model:'Advantage Pro', thickness:19, setting:'Indoor', playback:'Yes', ittf:'No', sturdiness:8.0, portability:9.0, level:'Home / office', price:600, notes:'Arrives 95% pre-assembled with independent halves. The convenience king of mid-range tables.' },
+  { id:'eliteroller', brand:'Stiga', model:'Elite Roller', thickness:16, setting:'Indoor', playback:'Yes', ittf:'No', sturdiness:7.5, portability:9.0, level:'Home / school', price:550, notes:'European classic for schools and rec rooms — compact fold and robust undercarriage.' },
+  { id:'spacesaver', brand:'Stiga', model:'Space Saver', thickness:16, setting:'Indoor', playback:'No', ittf:'No', sturdiness:6.5, portability:9.5, level:'Small spaces', price:350, notes:'Three-quarter-size table for flats and offices. Genuine fun where a full table won\'t fit.' },
+  { id:'c500m', brand:'Cornilleau', model:'500M Crossover', thickness:7, setting:'Outdoor', playback:'Yes', ittf:'No', sturdiness:9.0, portability:8.5, level:'Garden / all-weather', price:1400, notes:'The gold standard outdoor table. Resin-laminate top with anti-glare finish; lives outside year-round.' },
+  { id:'c700x', brand:'Cornilleau', model:'700X Crossover', thickness:8, setting:'Outdoor', playback:'Yes', ittf:'No', sturdiness:9.5, portability:8.5, level:'Garden / clubs', price:2000, notes:'Cornilleau\'s flagship outdoor: thicker top, best-in-class bounce for an all-weather board.' },
+  { id:'delhi25', brand:'Donic', model:'Delhi 25', thickness:25, setting:'Indoor', playback:'Yes', ittf:'Yes', sturdiness:9.0, portability:8.0, level:'Club / competition', price:1600, notes:'ITTF-approved 25mm used at international events. Big, stable and built for daily club abuse.' },
+  { id:'kettler10', brand:'Kettler', model:'Outdoor 10', thickness:22, setting:'Outdoor', playback:'Yes', ittf:'No', sturdiness:9.0, portability:8.0, level:'Garden / institutions', price:1300, notes:'German-built alu-bonded 22mm outdoor top — closest an outdoor table gets to indoor bounce.' },
+  { id:'myt7', brand:'Killerspin', model:'MyT7 BreakPoint', thickness:16, setting:'Indoor', playback:'Yes', ittf:'No', sturdiness:7.5, portability:8.5, level:'Home / rec room', price:700, notes:'Design-led home table with pocket-and-arc frame details. Solid rec-room choice in North America.' },
+  { id:'compact19', brand:'Butterfly', model:'Compact 19', thickness:19, setting:'Indoor', playback:'No', ittf:'No', sturdiness:7.0, portability:9.5, level:'Small spaces', price:800, notes:'Full-size top that folds completely flat for under-bed or vertical storage — unique storage footprint.' }
+];
+
+const BALLS = [
+  { id:'nitpre', brand:'Nittaku', model:'Premium 3-Star', stars:'3★', build:'Seamed', ittf:'Yes', durability:8.5, consistency:9.8, level:'Tournament', price:2.6, notes:'Made in Japan; the ball most pros pick when given a choice. Unmatched roundness and consistent bounce.' },
+  { id:'nitjtop', brand:'Nittaku', model:'J-Top Training', stars:'Training', build:'Seamed', ittf:'No', durability:8.5, consistency:8.8, level:'Training', price:1.1, notes:'The training ball of choice for serious clubs — near-3-star feel at half the price.' },
+  { id:'xsf3', brand:'Xushaofa', model:'3-Star Seamless', stars:'3★', build:'Seamless', ittf:'Yes', durability:9.5, consistency:9.2, level:'Tournament / club', price:1.7, notes:'The seamless pioneer. Extremely durable with an even bounce all over; slightly harder feel.' },
+  { id:'dhsd40', brand:'DHS', model:'D40+ 3-Star', stars:'3★', build:'Seamed', ittf:'Yes', durability:7.0, consistency:9.3, level:'Tournament', price:1.9, notes:'The official ball of most ITTF/WTT pro events. Plays true; breaks more often than rivals.' },
+  { id:'dhs1s', brand:'DHS', model:'D40+ 1-Star Training', stars:'1★', build:'Seamed', ittf:'No', durability:6.5, consistency:7.8, level:'Training', price:0.6, notes:'Cheap multiball fodder with the DHS feel. Expect variance and breakage in the bucket.' },
+  { id:'bfa40', brand:'Butterfly', model:'A40+ 3-Star', stars:'3★', build:'Seamed', ittf:'Yes', durability:8.0, consistency:9.4, level:'Tournament', price:2.2, notes:'Butterfly\'s premium poly ball, used at WTT events; crisp feel, very consistent batches.' },
+  { id:'bfr40', brand:'Butterfly', model:'R40+', stars:'3★', build:'Seamed', ittf:'Yes', durability:8.5, consistency:9.0, level:'Club / tournament', price:1.6, notes:'Tougher, slightly cheaper sibling of the A40+ — great club match ball.' },
+  { id:'dfv40', brand:'Double Fish', model:'V40+ 3-Star', stars:'3★', build:'Seamed', ittf:'Yes', durability:8.5, consistency:9.0, level:'Tournament / club', price:1.3, notes:'Former WTT ball with a slightly softer feel. Excellent value for sanctioned play.' },
+  { id:'gewosel', brand:'Gewo', model:'Select Pro 40+', stars:'3★', build:'Seamed', ittf:'Yes', durability:8.5, consistency:9.1, level:'Tournament / club', price:1.5, notes:'German brand favourite in European leagues; consistent and competitively priced.' },
+  { id:'joolaprime', brand:'JOOLA', model:'Prime 40+', stars:'3★', build:'Seamed', ittf:'Yes', durability:8.0, consistency:8.9, level:'Club', price:1.4, notes:'JOOLA\'s top competition ball, common in US leagues and tournaments.' },
+  { id:'joolaflash', brand:'JOOLA', model:'Flash Training', stars:'Training', build:'Seamed', ittf:'No', durability:7.5, consistency:8.0, level:'Training', price:0.5, notes:'Bulk 40+ training ball for robots and multiball — cheap and cheerful.' },
+  { id:'stigaperf', brand:'Stiga', model:'Perform 3-Star', stars:'3★', build:'Seamed', ittf:'Yes', durability:7.5, consistency:8.7, level:'Club', price:1.2, notes:'Accessible 3-star sold widely in retail; fine for club night, a step below Nittaku/DHS in feel.' },
+  { id:'sanweiabs', brand:'Sanwei', model:'ABS Pro Training', stars:'Training', build:'Seamed', ittf:'No', durability:8.0, consistency:8.2, level:'Training / robots', price:0.4, notes:'The default robot-hopper filler: tough ABS, low cost, surprisingly playable.' }
+];
+
+const ROBOTS = [
+  { id:'amicus-prime', brand:'Butterfly', model:'Amicus Prime', spinScore:10, maxFreq:100, drillScore:10, capacity:120, rtier:'Premium', app:'Yes', level:'Advanced', price:2100, notes:'Flagship 3-wheel robot developed with Butterfly Japan. Premium build, quiet feed, huge programmability.' },
+  { id:'amicus-expert', brand:'Butterfly', model:'Amicus Expert', spinScore:9, maxFreq:100, drillScore:9, capacity:120, rtier:'Premium', app:'No', level:'Advanced', price:1800, notes:'3-wheel spin system with a 3-year warranty; panel control instead of the app.' },
+  { id:'pp-omega', brand:'Power Pong', model:'Omega', spinScore:10, maxFreq:100, drillScore:10, capacity:110, rtier:'Premium', app:'Yes', level:'Advanced', price:2100, notes:'Hungarian 3-wheel design; per-ball spin amount control is the standout. Free tablet included.' },
+  { id:'pp-alpha', brand:'Power Pong', model:'Alpha', spinScore:9, maxFreq:100, drillScore:8, capacity:110, rtier:'Premium', app:'Yes', level:'Advanced', price:1300, notes:'Most of the Omega experience at a lower price.' },
+  { id:'pp-delta', brand:'Power Pong', model:'Delta', spinScore:8, maxFreq:90, drillScore:7, capacity:100, rtier:'Mid-range', app:'Yes', level:'Intermediate', price:900, notes:'Cheapest route into the Power Pong 3-wheel family.' },
+  { id:'pb-halo', brand:'Pongbot', model:'Halo S Pro', spinScore:9, maxFreq:100, drillScore:9, capacity:150, rtier:'Premium', app:'Yes', level:'Advanced', price:1400, notes:'CES 2026 floor-standing flagship; AI adapts drills to your performance.' },
+  { id:'pb-omni', brand:'Pongbot', model:'Omni S Pro', spinScore:8, maxFreq:95, drillScore:8, capacity:120, rtier:'Mid-range', app:'Yes', level:'Intermediate', price:800, notes:'Clamp-mount design with AI-driven rhythmic training.' },
+  { id:'pb-nova', brand:'Pongbot', model:'Nova S Pro', spinScore:9, maxFreq:90, drillScore:8, capacity:100, rtier:'Mid-range', app:'Yes', level:'Intermediate', price:380, notes:'Fits in a backpack; 264 coach-designed drills. Widely rated best value under $400.' },
+  { id:'newgy-2055', brand:'Newgy', model:'Robo-Pong 2055', spinScore:6, maxFreq:95, drillScore:7, capacity:200, rtier:'Mid-range', app:'No', level:'Intermediate', price:800, notes:'The original robot brand (1988), made in USA. Durable; no per-ball spin changes.' },
+  { id:'newgy-1055', brand:'Newgy', model:'Robo-Pong 1055', spinScore:5, maxFreq:85, drillScore:5, capacity:120, rtier:'Mid-range', app:'No', level:'Intermediate', price:500, notes:'Simpler sibling of the 2055 without the recycling net system.' },
+  { id:'suz-s201', brand:'Suz', model:'S201', spinScore:6, maxFreq:80, drillScore:4, capacity:100, rtier:'Mid-range', app:'No', level:'Beginner', price:250, notes:'Recycling net at a budget price — long sessions without reloading.' },
+  { id:'joola-v300', brand:'JOOLA', model:'Buddy Pro V300', spinScore:4, maxFreq:70, drillScore:3, capacity:100, rtier:'Entry', app:'No', level:'Beginner', price:120, notes:'1.1 kg, sets up in minutes. Frequently ranked the best pure-budget robot.' },
+  { id:'joola-ipong', brand:'JOOLA', model:'iPong Trainer Motion', spinScore:3, maxFreq:70, drillScore:2, capacity:100, rtier:'Entry', app:'No', level:'Beginner', price:100, notes:'Ultra-simple and portable; needs tweaking for consistency.' },
+  { id:'zxmoto', brand:'ZXMOTO', model:'Ball Machine', spinScore:5, maxFreq:70, drillScore:2, capacity:100, rtier:'Entry', app:'No', level:'Beginner', price:100, notes:'Mechanically consistent budget machine; documentation is thin in English.' },
+  { id:'waymark', brand:'WAYMARK', model:'Ping Pong Robot', spinScore:5, maxFreq:75, drillScore:3, capacity:200, rtier:'Entry', app:'No', level:'Beginner', price:150, notes:'~200-ball recycling system and 2-year warranty at an entry price.' }
+];
+
+/* ============ CATEGORY CONFIG ============ */
+const CATS = {
+  rubbers: {
+    label: 'Rubbers',
+    items: RUBBERS,
+    specs: [
+      { key:'speed', label:'Speed', max:10, w:25 },
+      { key:'spin', label:'Spin', max:10, w:30 },
+      { key:'control', label:'Control', max:10, w:25 },
+      { key:'durability', label:'Durability', max:10, w:20 }
+    ],
+    filters: [
+      { key:'type', label:'Type', options:['Tensor','Tacky','Hybrid'] },
+      { key:'side', label:'Side', options:['Forehand','Both'] },
+      { key:'level', label:'Level', options:['Beginner','Intermediate','Advanced'] }
+    ],
+    badges: ['type','throw','side'],
+    extra: [
+      { key:'type', label:'Type' }, { key:'hardness', label:'Sponge hardness' },
+      { key:'throw', label:'Throw angle' }, { key:'side', label:'Best side' },
+      { key:'level', label:'Skill level' }
+    ]
+  },
+  blades: {
+    label: 'Blades',
+    items: BLADES,
+    specs: [
+      { key:'speed', label:'Speed', max:10, w:50 },
+      { key:'control', label:'Control', max:10, w:50 }
+    ],
+    filters: [
+      { key:'comp', label:'Build', options:['All-wood','ALC (outer)','ALC (inner)','Carbon composite'] },
+      { key:'cls', label:'Class', options:['ALL','ALL+','OFF-','OFF','OFF+'] },
+      { key:'level', label:'Level', options:['Beginner','Intermediate','Advanced'] }
+    ],
+    badges: ['comp','cls'],
+    extra: [
+      { key:'comp', label:'Composition' }, { key:'plies', label:'Plies' },
+      { key:'weight', label:'Weight' }, { key:'cls', label:'Blade class' },
+      { key:'level', label:'Skill level' }
+    ]
+  },
+  bats: {
+    label: 'Bats',
+    items: BATS,
+    specs: [
+      { key:'speed', label:'Speed', max:10, w:33 },
+      { key:'spin', label:'Spin', max:10, w:33 },
+      { key:'control', label:'Control', max:10, w:34 }
+    ],
+    filters: [
+      { key:'level', label:'Level', options:['Beginner','Intermediate','Advanced'] },
+      { key:'ittf', label:'ITTF legal', options:['Yes','No'] }
+    ],
+    badges: ['level'],
+    extra: [
+      { key:'ittf', label:'ITTF legal rubbers' }, { key:'level', label:'Skill level' }
+    ]
+  },
+  tables: {
+    label: 'Tables',
+    items: TABLES,
+    specs: [
+      { key:'thickness', label:'Top', max:25, w:40, unit:'mm' },
+      { key:'sturdiness', label:'Sturdiness', max:10, w:40 },
+      { key:'portability', label:'Fold & move', max:10, w:20 }
+    ],
+    filters: [
+      { key:'setting', label:'Setting', options:['Indoor','Outdoor'] },
+      { key:'ittf', label:'ITTF approved', options:['Yes','No'] },
+      { key:'playback', label:'Playback mode', options:['Yes','No'] }
+    ],
+    badges: ['setting','level'],
+    extra: [
+      { key:'setting', label:'Setting' }, { key:'playback', label:'Playback mode' },
+      { key:'ittf', label:'ITTF approved' }, { key:'level', label:'Best for' }
+    ]
+  },
+  balls: {
+    label: 'Balls',
+    items: BALLS,
+    specs: [
+      { key:'durability', label:'Durability', max:10, w:50 },
+      { key:'consistency', label:'Consistency', max:10, w:50 }
+    ],
+    filters: [
+      { key:'stars', label:'Grade', options:['3★','1★','Training'] },
+      { key:'build', label:'Build', options:['Seamed','Seamless'] },
+      { key:'ittf', label:'ITTF approved', options:['Yes','No'] }
+    ],
+    badges: ['stars','build'],
+    extra: [
+      { key:'stars', label:'Grade' }, { key:'build', label:'Construction' },
+      { key:'ittf', label:'ITTF approved' }, { key:'level', label:'Best use' }
+    ],
+    priceUnit: 'USD / ball'
+  },
+  robots: {
+    label: 'Robots',
+    items: ROBOTS,
+    specs: [
+      { key:'spinScore', label:'Spin variety', max:10, w:30 },
+      { key:'drillScore', label:'Drills', max:10, w:25 },
+      { key:'maxFreq', label:'Balls / min', max:120, w:25, raw:true },
+      { key:'capacity', label:'Capacity', max:220, w:20, raw:true }
+    ],
+    filters: [
+      { key:'rtier', label:'Tier', options:['Entry','Mid-range','Premium'] },
+      { key:'app', label:'App control', options:['Yes','No'] }
+    ],
+    badges: ['rtier','level'],
+    extra: [
+      { key:'rtier', label:'Tier' }, { key:'app', label:'App control' },
+      { key:'level', label:'Skill level' }
+    ]
+  }
+};
+
+/* Compute bench score per item from weighted normalised specs */
+Object.values(CATS).forEach(cat => {
+  const totalW = cat.specs.reduce((a, s) => a + s.w, 0);
+  cat.items.forEach(it => {
+    let acc = 0;
+    cat.specs.forEach(s => { acc += Math.min(it[s.key] / s.max, 1) * s.w; });
+    it.score = Math.round((acc / totalW) * 100);
+  });
+});
+
+/* ============ VERIFIED PRODUCT LINKS & TRACKING ============ */
+/* Only products with hand-verified retailer URLs show "Where to buy".
+   Each link is an exact product page confirmed to exist (Jul 2026).
+   TODO: append your real affiliate parameters per programme
+   (e.g. Amazon Associates ?tag=, AWIN deep links for TT11). */
+const PRODUCT_LINKS = {
+  ten05: [
+    { name:'Bribar (UK)', region:'UK', url:'https://bribartt.co.uk/product/butterfly-tenergy-05-table-tennis-rubber/' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=b-tenergy-05' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/butterfly-tenergy-05' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/tenergy-05' },
+    { name:'Racket Supply', region:'US', url:'https://www.racketsupply.com/Butterfly-Tenergy-05-Table-Tennis-Rubber-p/butterfly-tenergy05.htm' }
+  ],
+  dig05: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/butterfly-dignics' }
+  ],
+  dig09c: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=b-dignics-09c' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/butterfly-dignics-09c' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/dignics-09C-dig09Cp' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/butterfly-dignics-09c' }
+  ],
+  mxp: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/tibhar-evolution-mx-p' },
+    { name:'Amazon', region:'US / Global', url:'https://www.amazon.com/TIBHAR-Evolution-Table-Tennis-Rubber/dp/B07957D9NB' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/tibhar-evolution-mx-p-table-tennis-inverted-rubber' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?pid=t-evolution-mx-p' }
+  ],
+  h3neo: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/dhs-hurricane-3-neo' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/dhs-hurricane-3-neo-39-degree-medium-soft-table-tennis-rubber' }
+  ],
+  rakza7: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=y-rakza-7' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/yasaka-rakza-7' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/yasaka-rakza-7' },
+    { name:'Yasaka Official', region:'Global', url:'https://yasakatabletennis.com/product/rakza-7' }
+  ],
+  rakzaz: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/yasaka-rakza-z' }
+  ],
+  fastg1: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/nittaku-fastarc-g-1' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?ar=1&pid=nittaku-fastarc-g-1&rs=u' }
+  ],
+  zyre03: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=b-zyre-03' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/zyre-03-zy03' }
+  ],
+  gla09c: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=b-glayzer-09c' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/glayzer-09C' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/butterfly-glayzer-09c-offensive-table-tennis-rubber' },
+    { name:'Nishohi', region:'Japan / Global', url:'https://www.nishohi.com/us/butterfly-glayzer-09c' },
+    { name:'Target', region:'US', url:'https://www.target.com/p/butterfly-glayzer-09c-1-9-red/-/A-94143178' }
+  ],
+  rozena: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?pid=b-rozena' }
+  ],
+  k3: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/tibhar-hybrid-k3' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=t-hybrid-k3' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/tibhar-hybrid-k3-table-tennis-rubber' }
+  ],
+  vegaeu: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/xiom-vega-europe' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/xiom-vega-europe-table-tennis-rubber' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?pid=xiom-vega-europe' }
+  ],
+  om8pro: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/xiom-omega-viii-pro' }
+  ],
+  bfm1: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=d-bluefire-m1' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/donic-bluefire-m1' },
+    { name:'Paddle Palace', region:'US', url:'https://www.paddlepalace.com/Donic-Bluefire-M1/productinfo/RDBM1/' }
+  ],
+  dynagr: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/joola-dynaryz-agr' }
+  ],
+  dnaxh: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/stiga-dna-hybrid-xh' },
+    { name:'Stiga Official', region:'EU', url:'https://www.stigasports.com/en/product/dna-hybrid-xh' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/stiga-dna-hybrid-xh-offensive-table-tennis-rubber' },
+    { name:'TT-Maximum', region:'UA / EU', url:'https://tt-maximum.com/en/shop/rubbers/stiga-dna-hybrid-xh' }
+  ],
+  gearhyper: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=sanwei-gear-hyper' }
+  ],
+  /* ---- blades ---- */
+  viscaria: [
+    { name:'Bribar (UK)', region:'UK', url:'https://bribartt.co.uk/product/butterfly-viscaria-table-tennis-blade/' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/butterfly-viscaria' }
+  ],
+  tballc: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=b-timo-boll-alc' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/butterfly-timo-boll-alc' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/timo-boll-alc' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/butterfly-timo-boll-alc-offensive-table-tennis-blade' }
+  ],
+  harimoto: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?pid=b-harimoto-if-alc&ar=1&rs=u' }
+  ],
+  korbel: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?ar=1&pid=b-pkorbel&rs=u' }
+  ],
+  clipper: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/stiga-clipper' }
+  ],
+  allround: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/stiga-allround-classic' }
+  ],
+  acoustic: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=nittaku-acoustic' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/nittaku-acoustic' }
+  ],
+  malin: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/yasaka-ma-lin-extra-offensive' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?pid=y-ma-lin-ex-off' }
+  ],
+  swextra: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/yasaka-sweden-extra' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?ar=1&pid=y-sweden-ex&rs=u' },
+    { name:'DHS Official', region:'Global', url:'https://dhs-tt.com/dhs_en/yasaka-sweden-extra' }
+  ],
+  hl5: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=dhs-hurricane-long-5' },
+    { name:'TableTennis11', region:'EU / Global', url:'https://www.tabletennis11.com/other_eng/dhs-hurricane-long-5' },
+    { name:'Paddle Palace', region:'US', url:'https://www.paddlepalace.com/DHS-Hurricane-Long-5/productinfo/SCHL5/' }
+  ],
+  /* ---- robots ---- */
+  'amicus-prime': [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=b-amicus-prime' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/amicus-prime-robot' },
+    { name:'Amazon', region:'US / Global', url:'https://www.amazon.com/Butterfly-Launcher-Thrower-Shooter-Support-Practice-Anytime/dp/B07FGK5LRP' },
+    { name:'TableTennisStore', region:'US', url:'https://tabletennisstore.us/products/butterfly-amicus-prime-robot' },
+    { name:'BumperNets', region:'US', url:'https://bumpernets.com/product/butterfly-amicus-prime-robot/' }
+  ],
+  'pp-omega': [
+    { name:'Power Pong Official', region:'US / Global', url:'https://shop.powerpong.us/collections/professional-robots' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=powerpong-omega' },
+    { name:'Paddle Palace', region:'US', url:'https://www.paddlepalace.com/Paddle-Palace-Power-Pong-Omega-Robot/productinfo/OWVOG/' },
+    { name:'Amazon', region:'US / Global', url:'https://www.amazon.com/Power-Pong-Robot-Wireless-Technology/dp/B07Z41Y74D' },
+    { name:'Nishohi', region:'Japan / Global', url:'https://www.nishohi.com/us/power-pong-omega-table-tennis-robot' }
+  ],
+  'pp-alpha': [
+    { name:'Power Pong Official', region:'US / Global', url:'https://shop.powerpong.us/collections/professional-robots' }
+  ],
+  'pp-delta': [
+    { name:'Power Pong Official', region:'US / Global', url:'https://shop.powerpong.us/collections/professional-robots' }
+  ],
+  'pb-nova': [
+    { name:'Pongbot Official', region:'Global', url:'https://store.pongbotsports.com/products/nova-s-pro' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=pongbot-nova-s-pro' }
+  ],
+  'newgy-2055': [
+    { name:'Newgy Official', region:'US', url:'https://www.newgy.com/products/newgy-robo-pong-2055' },
+    { name:'BumperNets', region:'US', url:'https://bumpernets.com/product/newgy-robo-pong-2055-table-tennis-robot/' }
+  ],
+  'newgy-1055': [
+    { name:'Newgy Official', region:'US', url:'https://www.newgy.com/products/newgy-robo-pong-1055' },
+    { name:'BumperNets', region:'US', url:'https://bumpernets.com/product/newgy-robo-pong-1055-table-tennis-robot/' }
+  ],
+  /* ---- pre-made bats ---- */
+  palioexp: [
+    { name:'Palio ETT (UK)', region:'UK / Global', url:'https://palioett.com/product/palio-expert-3-bat-case-expert-table-tennis/' },
+    { name:'Amazon', region:'US / Global', url:'https://www.amazon.com/Palio-Expert-Table-Tennis-Racket/dp/B07V4QCZQS' }
+  ],
+  paliomas: [
+    { name:'Palio ETT (UK)', region:'UK / Global', url:'https://palioett.com/product/palio-master-3-bat-case-expert-table-tennis/' }
+  ],
+  palioleg: [
+    { name:'Palio ETT (UK)', region:'UK / Global', url:'https://palioett.com/product/palio-legend-3-bat-case-expert-table-tennis/' }
+  ],
+  joolainf: [
+    { name:'Amazon', region:'US / Global', url:'https://www.amazon.com/JOOLA-Infinity-Overdrive-Professional-Performance/dp/B0B94GKV6F' }
+  ],
+  /* ---- tables ---- */
+  cf25: [
+    { name:'Megaspin', region:'US', url:'https://www.megaspin.net/store/default.asp?pid=b-centrefold-25' },
+    { name:'Butterfly Official', region:'US', url:'https://shop.butterflyonline.com/centrefold-25-table' }
+  ],
+  c500m: [
+    { name:'BestOutdoorPingPongTables', region:'US', url:'https://bestoutdoorpingpongtables.com/product/cornilleau-500m/' }
+  ],
+  /* ---- balls ---- */
+  nitpre: [
+    { name:'TableTennis11', region:'EU / Global', url:'https://tabletennis11.com/en/nittaku-premium-40-3-ittf-3pcs-seam' },
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/default.asp?pid=nitt-40p-3-3' }
+  ],
+  dhsd40: [
+    { name:'Megaspin', region:'US / Global', url:'https://www.megaspin.net/store/product-reviews.asp?pid=dhs-3-star-d40p-10' }
+  ]
+};
+
+function utm(url, link, product, category) {
+  const sep = url.includes('?') ? '&' : '?';
+  return url + sep + [
+    'utm_source=ttbench',
+    'utm_medium=affiliate',
+    'utm_campaign=' + encodeURIComponent(category),
+    'utm_content=' + encodeURIComponent(product.id),
+    'utm_term=' + encodeURIComponent(link.name.toLowerCase().replace(/\s+/g, '-'))
+  ].join('&');
+}
+
+/* ============ APP ============ */
+createApp({
+  setup() {
+    const cats = CATS;
+    const activeCat = ref('rubbers');
+    const query = ref('');
+    const sortBy = ref('score');
+    const filters = ref({});
+    const selected = ref([]);
+    const showCompare = ref(false);
+    const detailItem = ref(null);
+
+    const detailLinks = computed(() =>
+      detailItem.value ? (PRODUCT_LINKS[detailItem.value.id] || []).slice(0, 5) : []
+    );
+
+    function openDetail(item) { detailItem.value = item; }
+
+    function buildLink(link, product) {
+      return utm(link.url, link, product, activeCat.value);
+    }
+
+    function trackClick(link, product) {
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({
+        event: 'affiliate_click',
+        retailer: link.name,
+        product_id: product.id,
+        product_name: product.brand + ' ' + product.model,
+        product_category: activeCat.value,
+        product_price_usd: product.price,
+        bench_score: product.score
+      });
+    }
+
+    const cat = computed(() => cats[activeCat.value]);
+    const totalItems = Object.values(cats).reduce((a, c) => a + c.items.length, 0);
+
+    function switchCat(key) {
+      activeCat.value = key;
+      query.value = '';
+      filters.value = {};
+      selected.value = [];
+      showCompare.value = false;
+      detailItem.value = null;
+    }
+    function setFilter(key, val) {
+      filters.value = { ...filters.value, [key]: val };
+    }
+
+    const filtered = computed(() => {
+      let list = cat.value.items.filter(r => {
+        const q = query.value.trim().toLowerCase();
+        if (q && !(r.brand + ' ' + r.model).toLowerCase().includes(q)) return false;
+        for (const fg of cat.value.filters) {
+          const sel = filters.value[fg.key];
+          if (sel && r[fg.key] !== sel) return false;
+        }
+        return true;
+      });
+      const s = sortBy.value;
+      return [...list].sort((a, b) => {
+        if (s === 'score') return b.score - a.score;
+        if (s === 'priceAsc') return a.price - b.price;
+        if (s === 'priceDesc') return b.price - a.price;
+        return (a.brand + a.model).localeCompare(b.brand + b.model);
+      });
+    });
+
+    const selectedItems = computed(() =>
+      selected.value.map(id => cat.value.items.find(r => r.id === id)).filter(Boolean)
+    );
+
+    function toggleCompare(id) {
+      const i = selected.value.indexOf(id);
+      if (i >= 0) selected.value.splice(i, 1);
+      else if (selected.value.length < 3) selected.value.push(id);
+    }
+    const isSelected = id => selected.value.includes(id);
+    const pct = (v, max) => Math.min(100, Math.round((v / max) * 100)) + '%';
+    const fmtSpec = (v, s) => s.raw ? v + (s.unit ? ' ' + s.unit : '') : (s.unit ? v + ' ' + s.unit : v + '/' + s.max);
+    const itemBadges = r => cat.value.badges.map(k => r[k]).filter(Boolean);
+    const isBestHigh = (r, key) =>
+      selectedItems.value.length > 1 && r[key] === Math.max(...selectedItems.value.map(x => x[key]));
+    const isBestLow = (r, key) =>
+      selectedItems.value.length > 1 && r[key] === Math.min(...selectedItems.value.map(x => x[key]));
+
+    return {
+      cats, activeCat, cat, totalItems, query, sortBy, filters, selected, showCompare,
+      filtered, selectedItems, switchCat, setFilter, toggleCompare, isSelected,
+      pct, fmtSpec, itemBadges, isBestHigh, isBestLow,
+      detailItem, detailLinks, openDetail, buildLink, trackClick
+    };
+  }
+}).mount('#app');
+</script>
+</body>
+</html>
