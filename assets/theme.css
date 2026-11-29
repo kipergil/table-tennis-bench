@@ -242,11 +242,18 @@ button { cursor: pointer; }
 
 /* Media well: image with a graceful placeholder behind it */
 .media {
-  position: relative; aspect-ratio: 16 / 10; background: var(--c-surface-2);
+  position: relative; aspect-ratio: 4 / 3; background: #fff;
   display: grid; place-items: center; overflow: hidden;
 }
-.media img { width: 100%; height: 100%; object-fit: contain; padding: var(--space-3); background: #fff; cursor: zoom-in; }
+/* The photo fills the frame and is scaled to fit inside it (like background-size: contain),
+   so any aspect ratio shows in full: never cropped, never stretched. */
+.media img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: contain; object-position: center; padding: var(--space-3);
+  background: #fff; cursor: zoom-in;
+}
 .detail-grid .media { aspect-ratio: 1 / 1; }
+.media:not(:has(img)) { background: var(--c-surface-2); }
 .media .placeholder { width: 42%; height: 42%; color: var(--c-border-strong); }
 .media .placeholder .icon { width: 100%; height: 100%; stroke-width: 1.2; }
 .media-tag { position: absolute; top: var(--space-3); display: inline-flex; align-items: center; gap: 4px; }
@@ -287,7 +294,12 @@ button { cursor: pointer; }
   padding: var(--space-5);
   animation: rise 240ms var(--ease);
 }
-.modal-close { position: absolute; top: var(--space-3); right: var(--space-3); }
+/* Close button stays visible above content and while the modal scrolls */
+.modal-close {
+  position: sticky; top: var(--space-3); float: right; z-index: 5;
+  margin: calc(-1 * var(--space-2)) calc(-1 * var(--space-2)) 0 var(--space-2);
+  background: var(--c-surface); box-shadow: var(--shadow-md);
+}
 @keyframes fade { from { opacity: 0; } }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 
@@ -360,7 +372,7 @@ td.is-best::after { content: " ★"; color: var(--c-accent); }
 
 .detail-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: var(--space-5); align-items: start; }
 .detail-grid .media { border-radius: var(--radius-md); }
-.detail-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(24px, 4vw, 32px); line-height: 1.1; margin: 2px 0 var(--space-2); padding-right: 44px; }
+.detail-title { font-family: var(--font-display); font-weight: 800; font-size: clamp(24px, 4vw, 32px); line-height: 1.1; margin: 2px 0 var(--space-2); }
 .credit { font-size: 12px; color: var(--c-text-muted); margin-top: var(--space-2); }
 .fine-print { font-size: 12.5px; color: var(--c-text-muted); margin-top: var(--space-3); }
 
