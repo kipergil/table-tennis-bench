@@ -24,6 +24,14 @@
   })(window,document,'script','dataLayer','GTM-XXXXXXX');
 </script>
 <!-- End Google Tag Manager -->
+<!-- Feedback widget (https://github.com/kipergil/kipergil.github.io/tree/master/feedback).
+     Messages go to the "feedback" collection in Directus. Bump ?v= when the widget changes. -->
+<script defer src="https://kipergil.github.io/feedback/feedback.js?v=1.3.1"
+        data-endpoint="https://directus-kips-u25134.vm.elestio.app"
+        data-app="TT Bench"
+        data-lang="en"
+        data-color="#0f6e55"
+        data-intro="Spotted a wrong spec or price, a missing product, or a bug? Tell me."></script>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -182,6 +190,7 @@
   <footer class="site-footer" v-if="ready">
     <div class="container">
       <p>Ratings are editorial estimates put on one scale from community databases (Revspin), specialist reviews (TableTennisDaily, Racket Insight, PingSunday, Expert Table Tennis) and maker specs. Product photos belong to the sites credited on each product. Review videos are embedded from YouTube and belong to their creators. The catalog is checked and refreshed every week. Check current specs and prices with the seller before you buy. Bench score is a weighted mix of each category's specs, not an official rating.</p>
+      <p style="margin-top:12px"><button type="button" class="btn btn-outline btn-sm" data-feedback-open>Send feedback</button> Found a wrong spec, a missing product or a bug? Let me know.</p>
     </div>
   </footer>
 
