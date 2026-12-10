@@ -1,6 +1,6 @@
 /* TT Bench app: all product data lives in data/catalog.json.
    This file only holds behaviour; see docs/MAINTAINING.md for the data format. */
-const { createApp, ref, computed, watch, onMounted, onBeforeUnmount } = Vue;
+const { createApp, ref, computed, watch, nextTick, onMounted, onBeforeUnmount } = Vue;
 
 const DATA_URL = 'data/catalog.json';
 const THEME_KEY = 'ttb-theme';
@@ -196,6 +196,20 @@ createApp({
       else if (showCompare.value) showCompare.value = false;
     }
     watch([detailItem, showCompare], ([d, c]) => { document.body.style.overflow = d || c ? 'hidden' : ''; });
+
+    /* Keep the feedback widget's floating button above the compare tray.
+       Styles set on the widget's host element override its own default offset. */
+    function liftFeedbackButton() {
+      nextTick(() => {
+        const host = document.querySelector('[data-app-feedback]');
+        if (!host) return;
+        const tray = document.querySelector('.tray');
+        if (tray) host.style.setProperty('--offset', Math.round(window.innerHeight - tray.getBoundingClientRect().top + 12) + 'px');
+        else host.style.removeProperty('--offset');
+      });
+    }
+    watch([() => selected.value.length, showCompare], liftFeedbackButton);
+    window.addEventListener('resize', liftFeedbackButton);
     function onHash() {
       if (!ready.value) return;
       const h = readHash();
