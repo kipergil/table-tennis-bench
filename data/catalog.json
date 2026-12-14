@@ -95,8 +95,8 @@
           "type": "Tensor",
           "speed": 9.3,
           "spin": 9.5,
-          "control": 8.7,
-          "durability": 6.5,
+          "control": 8.5,
+          "durability": 6.8,
           "hardness": "Medium-hard (36°)",
           "throw": "High",
           "side": "Both",
@@ -115,11 +115,6 @@
               "url": "https://www.megaspin.net/store/default.asp?pid=b-tenergy-05"
             },
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-tenergy-05"
-            },
-            {
               "name": "Butterfly Official",
               "region": "US",
               "url": "https://shop.butterflyonline.com/tenergy-05"
@@ -128,6 +123,11 @@
               "name": "Racket Supply",
               "region": "US",
               "url": "https://www.racketsupply.com/Butterfly-Tenergy-05-Table-Tennis-Rubber-p/butterfly-tenergy05.htm"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-tenergy-05-rubber"
             }
           ],
           "image": {
@@ -155,21 +155,26 @@
           "brand": "Butterfly",
           "model": "Dignics 05",
           "type": "Tensor",
-          "speed": 9.5,
+          "speed": 9.3,
           "spin": 9.6,
           "control": 8.8,
-          "durability": 7.5,
+          "durability": 7.8,
           "hardness": "Hard (40°)",
           "throw": "High",
           "side": "Both",
           "level": "Advanced",
-          "price": 105,
+          "price": 95,
           "notes": "Tenergy evolved: Spring Sponge X gives more gears and better durability. Merciless for weaker technique.",
           "buy": [
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-dignics"
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-dignics-05"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-dignics-05-rubber"
             }
           ],
           "image": {
@@ -197,7 +202,7 @@
           "brand": "Butterfly",
           "model": "Dignics 09C",
           "type": "Hybrid",
-          "speed": 9.2,
+          "speed": 9.0,
           "spin": 9.7,
           "control": 8.9,
           "durability": 7.5,
@@ -205,18 +210,13 @@
           "throw": "Medium-high",
           "side": "Forehand",
           "level": "Advanced",
-          "price": 105,
+          "price": 95,
           "notes": "Tacky topsheet + tensor sponge. Used by many pros; devastating serves and opening loops.",
           "buy": [
             {
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/default.asp?pid=b-dignics-09c"
-            },
-            {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-dignics-09c"
             },
             {
               "name": "Butterfly Official",
@@ -227,6 +227,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-dignics-09c"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-dignics-09c-rubber"
             }
           ],
           "image": {
@@ -325,7 +330,7 @@
             {
               "name": "TableTennisStore",
               "region": "US",
-              "url": "https://tabletennisstore.us/products/butterfly-glayzer-09c-offensive-table-tennis-rubber"
+              "url": "https://tabletennisstore.us/products/butterfly-glayzer-09c"
             },
             {
               "name": "Nishohi",
@@ -333,9 +338,9 @@
               "url": "https://www.nishohi.com/us/butterfly-glayzer-09c"
             },
             {
-              "name": "Target",
+              "name": "Paddle Palace",
               "region": "US",
-              "url": "https://www.target.com/p/butterfly-glayzer-09c-1-9-red/-/A-94143178"
+              "url": "https://www.paddlepalace.com/products/butterfly-glayzer-09c-rubber"
             }
           ],
           "image": {
@@ -364,14 +369,14 @@
           "model": "Rozena",
           "type": "Tensor",
           "speed": 8.8,
-          "spin": 8.9,
-          "control": 9.1,
+          "spin": 8.6,
+          "control": 8.9,
           "durability": 7,
           "hardness": "Medium (35°)",
           "throw": "Medium-high",
           "side": "Both",
           "level": "Intermediate",
-          "price": 55,
+          "price": 40,
           "notes": "Forgiving \"tolerance\" tensor — Tenergy-lite with a wider sweet spot. Great first serious rubber.",
           "buy": [
             {
@@ -476,7 +481,7 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/tibhar-hybrid-k3"
+              "url": "https://tabletennis11.com/en/tibhar-hybrid-k3"
             },
             {
               "name": "Megaspin",
@@ -487,6 +492,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/tibhar-hybrid-k3-table-tennis-rubber"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/tibhar-hybrid-k3-rubber"
             }
           ],
           "image": {
@@ -517,12 +527,12 @@
           "speed": 8.3,
           "spin": 9.6,
           "control": 8.8,
-          "durability": 8.5,
+          "durability": 8.2,
           "hardness": "Hard (39–40°)",
           "throw": "Medium",
           "side": "Forehand",
           "level": "Advanced",
-          "price": 25,
+          "price": 30,
           "notes": "The Chinese national forehand. Unmatched spin on serves and loops but demands full-body technique.",
           "buy": [
             {
@@ -562,16 +572,27 @@
           "model": "Hurricane 3 (Commercial)",
           "type": "Tacky",
           "speed": 7.8,
-          "spin": 9.4,
+          "spin": 9.1,
           "control": 8.9,
-          "durability": 8.5,
+          "durability": 8.2,
           "hardness": "Hard (39–41°)",
           "throw": "Medium",
           "side": "Forehand",
           "level": "Intermediate",
-          "price": 18,
+          "price": 28,
           "notes": "Cheapest route into tacky Chinese rubber. Slow unless boosted; superb for learning spin.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/dhs-hurricane-3-rubber"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/dhs-hurricane-3-inverted-39-medium"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/rubbers/dhs-hurricane-3-provincial.jpg",
             "source": "Revspin",
@@ -611,7 +632,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/xiom-omega-viii-pro"
+              "url": "https://tabletennis11.com/en/xiom-omega-viii-pro"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/omega-8-viii-pro-1"
             }
           ],
           "image": {
@@ -694,7 +720,7 @@
           "throw": "Medium-high",
           "side": "Both",
           "level": "Intermediate",
-          "price": 45,
+          "price": 53,
           "notes": "Durable all-round tensor with a loyal following. Excellent value workhorse for club players.",
           "buy": [
             {
@@ -740,7 +766,7 @@
           "type": "Hybrid",
           "speed": 8.8,
           "spin": 9.4,
-          "control": 8.8,
+          "control": 9.0,
           "durability": 8,
           "hardness": "Hard (50°)",
           "throw": "Medium",
@@ -752,7 +778,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/yasaka-rakza-z"
+              "url": "https://tabletennis11.com/en/yasaka-rakza-z"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/yasaka-rakza-z-offensive-table-tennis-rubber"
             }
           ],
           "image": {
@@ -841,12 +872,17 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/donic-bluefire-m1"
+              "url": "https://tabletennis11.com/en/donic-bluefire-m1"
             },
             {
               "name": "Paddle Palace",
               "region": "US",
               "url": "https://www.paddlepalace.com/Donic-Bluefire-M1/productinfo/RDBM1/"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/donic-bluefire-m1-high-tension-rubber"
             }
           ],
           "image": {
@@ -882,13 +918,13 @@
           "throw": "Medium",
           "side": "Forehand",
           "level": "Advanced",
-          "price": 60,
+          "price": 78,
           "notes": "European-made hybrid used by Stiga pros; safe pick if you want ESN feel with tack.",
           "buy": [
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/stiga-dna-hybrid-xh"
+              "url": "https://tabletennis11.com/en/stiga-dna-hybrid-xh"
             },
             {
               "name": "Stiga Official",
@@ -898,7 +934,7 @@
             {
               "name": "TableTennisStore",
               "region": "US",
-              "url": "https://tabletennisstore.us/products/stiga-dna-hybrid-xh-offensive-table-tennis-rubber"
+              "url": "https://tabletennisstore.us/products/stiga-dna-hybrid-xh"
             },
             {
               "name": "TT-Maximum",
@@ -1017,7 +1053,7 @@
           "throw": "Medium-high",
           "side": "Both",
           "level": "Advanced",
-          "price": 70,
+          "price": 60,
           "notes": "Thick-sponge, thin-topsheet design that's a dream to topspin with. Fast but not wild.",
           "buy": [
             {
@@ -1045,6 +1081,38 @@
           ],
           "status": "active",
           "lastReviewed": "2026-07-01"
+        },
+        {
+          "id": "rasr37",
+          "brand": "Andro",
+          "model": "Rasanter R37",
+          "type": "Tensor",
+          "speed": 8.7,
+          "spin": 9.1,
+          "control": 9.4,
+          "durability": 7.8,
+          "hardness": "Soft (37°)",
+          "throw": "Medium-high",
+          "side": "Both",
+          "level": "Beginner",
+          "price": 53,
+          "notes": "Softest Rasanter: a forgiving, control-first tensor that still spins well. Good first step up from Vega-class rubbers; short of pace for hard hitters.",
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/andro-rasanter-r37"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/andro-rasanter-r37-rubber"
+            }
+          ],
+          "image": null,
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
