@@ -1211,9 +1211,14 @@
               "url": "https://bribartt.co.uk/product/butterfly-viscaria-table-tennis-blade/"
             },
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-viscaria"
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/viscaria-blade-7669p"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-viscaria-shakehand-blade"
             }
           ],
           "image": {
@@ -1256,11 +1261,6 @@
               "url": "https://www.megaspin.net/store/default.asp?pid=b-timo-boll-alc"
             },
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-timo-boll-alc"
-            },
-            {
               "name": "Butterfly Official",
               "region": "US",
               "url": "https://shop.butterflyonline.com/timo-boll-alc"
@@ -1269,6 +1269,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-timo-boll-alc-offensive-table-tennis-blade"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-timo-boll-alc-shakehand-blade"
             }
           ],
           "image": {
@@ -1405,7 +1410,7 @@
           "weight": "~85 g",
           "cls": "ALL+",
           "level": "Intermediate",
-          "price": 90,
+          "price": 75,
           "notes": "Legendary 5-ply that keeps the ball on the racket longer for feel and control.",
           "buy": [],
           "image": {
@@ -1434,7 +1439,7 @@
           "weight": "~88 g",
           "cls": "OFF-",
           "level": "Intermediate",
-          "price": 60,
+          "price": 70,
           "notes": "The classic 5-ply looping blade — Harimoto famously used it for years growing up.",
           "buy": [
             {
@@ -1515,7 +1520,7 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/stiga-allround-classic"
+              "url": "https://tabletennis11.com/en/stiga-allround-classic"
             }
           ],
           "image": {
@@ -1544,8 +1549,8 @@
           "weight": "~85 g",
           "cls": "OFF",
           "level": "Intermediate",
-          "price": 60,
-          "notes": "Hand-selected veneers with surprising speed for all-wood. Big value at ~$60.",
+          "price": 100,
+          "notes": "Hand-selected veneers with surprising speed for all-wood.",
           "buy": [],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/stiga-eternity-vps-v.jpg",
@@ -1641,7 +1646,7 @@
           "weight": "~88 g",
           "cls": "OFF-",
           "level": "Advanced",
-          "price": 140,
+          "price": 165,
           "notes": "Violin's slightly thicker, more stable sibling. Beautiful woody feedback.",
           "buy": [
             {
@@ -1652,7 +1657,7 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/nittaku-acoustic"
+              "url": "https://tabletennis11.com/en/nittaku-acoustic"
             }
           ],
           "image": {
@@ -1681,8 +1686,8 @@
           "weight": "~86 g",
           "cls": "OFF-",
           "level": "Intermediate",
-          "price": 40,
-          "notes": "Iconic budget 5-ply — a touch faster than Yasaka Offensive. Massive bang for buck.",
+          "price": 65,
+          "notes": "Iconic 5-ply — a touch faster than Yasaka Offensive. Yasaka now sells it as Myth Extra Offensive (same blade, ~$79).",
           "buy": [
             {
               "name": "TableTennis11",
@@ -1732,17 +1737,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/yasaka-sweden-extra"
+              "url": "https://tabletennis11.com/en/yasaka-sweden-extra"
             },
             {
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?ar=1&pid=y-sweden-ex&rs=u"
-            },
-            {
-              "name": "DHS Official",
-              "region": "Global",
-              "url": "https://dhs-tt.com/dhs_en/yasaka-sweden-extra"
             }
           ],
           "image": {
@@ -1776,7 +1776,7 @@
           "weight": "~90 g",
           "cls": "OFF+",
           "level": "Advanced",
-          "price": 180,
+          "price": 240,
           "notes": "Ma Long's blade. Stiff, powerful, built for Hurricane rubbers and full-power loops.",
           "buy": [
             {
@@ -1787,12 +1787,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/dhs-hurricane-long-5"
+              "url": "https://tabletennis11.com/en/dhs-hurricane-long-5"
             },
             {
               "name": "Paddle Palace",
               "region": "US",
-              "url": "https://www.paddlepalace.com/DHS-Hurricane-Long-5/productinfo/SCHL5/"
+              "url": "https://www.paddlepalace.com/products/dhs-hurricane-long-5-shakehand-blade"
             }
           ],
           "image": {
@@ -1866,6 +1866,71 @@
           ],
           "status": "discontinued",
           "lastReviewed": "2026-07-01"
+        },
+        {
+          "id": "mythcarbon",
+          "brand": "Yasaka",
+          "model": "Myth Carbon",
+          "comp": "Carbon composite",
+          "plies": "5+2",
+          "speed": 8.7,
+          "control": 8.5,
+          "weight": "~86 g",
+          "cls": "OFF",
+          "level": "Intermediate",
+          "price": 95,
+          "notes": "The former Ma Lin Carbon, renamed in Yasaka's Myth series. Carbon-fleece layers next to the core give extra pace with a softer, woodier touch; a common first carbon blade.",
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/yasaka-myth-carbon"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/yasaka-myth-carbon-shakehand-blade"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/38137-yasaka-myth-carbon"
+            }
+          ],
+          "image": null,
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
+        },
+        {
+          "id": "h301",
+          "brand": "DHS",
+          "model": "Hurricane 301",
+          "comp": "Carbon composite",
+          "plies": "5+2",
+          "speed": 8.7,
+          "control": 8.9,
+          "weight": "~89 g",
+          "cls": "OFF",
+          "level": "Intermediate",
+          "price": 80,
+          "notes": "The Hurricane Long 5's budget little brother: fibre layers next to the core give a soft touch short and extra power on big loops.",
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/dhs-hurricane-301-shakehand-blade"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/dhs-hurricane-301"
+            }
+          ],
+          "image": null,
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
