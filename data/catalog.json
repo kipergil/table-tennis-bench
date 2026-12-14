@@ -2413,7 +2413,7 @@
           "sturdiness": 9.5,
           "portability": 8.5,
           "level": "Club / competition",
-          "price": 3200,
+          "price": 2800,
           "notes": "The tournament workhorse seen at national events worldwide. Superb bounce, effortless one-person folding.",
           "buy": [
             {
@@ -2425,6 +2425,11 @@
               "name": "Butterfly Official",
               "region": "US",
               "url": "https://shop.butterflyonline.com/centrefold-25-table"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-centerfold-25-table"
             }
           ],
           "image": {
@@ -2505,6 +2510,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-playback-19-rollaway-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B000JFKH04"
             }
           ],
           "image": {
@@ -2529,7 +2539,13 @@
           "level": "Home",
           "price": 450,
           "notes": "America's best-selling home table. 10-minute assembly, easy fold — bounce is decent, not club-grade.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B002HWNVZK"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -2587,7 +2603,7 @@
           "sturdiness": 7.5,
           "portability": 8,
           "level": "Home / garden",
-          "price": 700,
+          "price": 575,
           "notes": "Aluminium-composite outdoor top that shrugs off weather. Lower bounce than indoor boards, as with all outdoor tables.",
           "buy": [
             {
@@ -2615,7 +2631,7 @@
           "id": "advantage",
           "brand": "Stiga",
           "model": "Advantage Pro",
-          "thickness": 19,
+          "thickness": 18,
           "setting": "Indoor",
           "playback": "Yes",
           "ittf": "No",
@@ -2624,7 +2640,13 @@
           "level": "Home / office",
           "price": 600,
           "notes": "Arrives 95% pre-assembled with independent halves. The convenience king of mid-range tables.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Stiga US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-advantage-pro-table-tennis-table"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -2673,7 +2695,18 @@
           "level": "Small spaces",
           "price": 350,
           "notes": "Three-quarter-size table for flats and offices. Genuine fun where a full table won't fit.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Stiga US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-space-saver-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B01JMTDZ56"
+            }
+          ],
           "image": null,
           "videos": [],
           "status": "active",
@@ -2730,9 +2763,20 @@
           "sturdiness": 9.5,
           "portability": 8.5,
           "level": "Garden / clubs",
-          "price": 2000,
+          "price": 2950,
           "notes": "Cornilleau's flagship outdoor: thicker top, best-in-class bounce for an all-weather board.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/cornilleau-700x-outdoor-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B08P3V12BR"
+            }
+          ],
           "image": null,
           "videos": [],
           "status": "active",
@@ -2749,13 +2793,18 @@
           "sturdiness": 9,
           "portability": 8,
           "level": "Club / competition",
-          "price": 1600,
+          "price": 2400,
           "notes": "ITTF-approved 25mm used at international events. Big, stable and built for daily club abuse.",
           "buy": [
             {
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/donic-delhi-25-table-tennis-table"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/donic-delhi-25-table"
             }
           ],
           "image": {
@@ -2832,9 +2881,20 @@
           "sturdiness": 7,
           "portability": 9.5,
           "level": "Small spaces",
-          "price": 800,
+          "price": 1150,
           "notes": "Full-size top that folds completely flat for under-bed or vertical storage — unique storage footprint.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/compact-table"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-compact-19-table-tennis-table"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -2850,6 +2910,41 @@
           ],
           "status": "active",
           "lastReviewed": "2026-07-01"
+        },
+        {
+          "id": "waldner25",
+          "brand": "Donic",
+          "model": "Waldner Classic 25",
+          "thickness": 25,
+          "setting": "Indoor",
+          "playback": "Yes",
+          "ittf": "Yes",
+          "sturdiness": 8.5,
+          "portability": 8,
+          "level": "Home / club",
+          "price": 1300,
+          "notes": "ITTF-approved 25mm top for well under Delhi money. German-made; each half folds and rolls on its own undercarriage.",
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/donic-waldner-classic-25-table"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/donic-waldner-classic-25-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B00GO5XEWQ"
+            }
+          ],
+          "image": null,
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -3452,7 +3547,7 @@
           "brand": "Power Pong",
           "model": "Omega",
           "spinScore": 10,
-          "maxFreq": 100,
+          "maxFreq": 120,
           "drillScore": 10,
           "capacity": 110,
           "rtier": "Premium",
@@ -3464,7 +3559,7 @@
             {
               "name": "Power Pong Official",
               "region": "US / Global",
-              "url": "https://shop.powerpong.us/collections/professional-robots"
+              "url": "https://powerpong.us/product/power-pong-omega-table-tennis-robot/"
             },
             {
               "name": "Megaspin",
@@ -3472,19 +3567,14 @@
               "url": "https://www.megaspin.net/store/default.asp?pid=powerpong-omega"
             },
             {
-              "name": "Paddle Palace",
-              "region": "US",
-              "url": "https://www.paddlepalace.com/Paddle-Palace-Power-Pong-Omega-Robot/productinfo/OWVOG/"
-            },
-            {
-              "name": "Amazon",
-              "region": "US / Global",
-              "url": "https://www.amazon.com/Power-Pong-Robot-Wireless-Technology/dp/B07Z41Y74D"
-            },
-            {
               "name": "Nishohi",
               "region": "Japan / Global",
               "url": "https://www.nishohi.com/us/power-pong-omega-table-tennis-robot"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/power-pong-omega-professional-table-tennis-robot"
             }
           ],
           "image": {
@@ -3518,13 +3608,13 @@
           "rtier": "Premium",
           "app": "Yes",
           "level": "Advanced",
-          "price": 1300,
+          "price": 1500,
           "notes": "Most of the Omega experience at a lower price.",
           "buy": [
             {
               "name": "Power Pong Official",
               "region": "US / Global",
-              "url": "https://shop.powerpong.us/collections/professional-robots"
+              "url": "https://powerpong.us/product/power-pong-alpha-plus-table-tennis-robot/"
             },
             {
               "name": "TableTennisStore",
@@ -3555,21 +3645,26 @@
           "maxFreq": 90,
           "drillScore": 7,
           "capacity": 100,
-          "rtier": "Mid-range",
-          "app": "Yes",
+          "rtier": "Premium",
+          "app": "No",
           "level": "Intermediate",
-          "price": 900,
-          "notes": "Cheapest route into the Power Pong 3-wheel family.",
+          "price": 1750,
+          "notes": "Omega's 3-wheel head and 8-ball drills, run from a physical control box instead of the app.",
           "buy": [
             {
               "name": "Power Pong Official",
               "region": "US / Global",
-              "url": "https://shop.powerpong.us/collections/professional-robots"
+              "url": "https://powerpong.us/product/power-pong-delta-table-tennis-robot/"
             },
             {
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/power-pong-delta-table-tennis-robot"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/paddle-palace-power-pong-delta-robot"
             }
           ],
           "image": {
@@ -3594,11 +3689,11 @@
           "spinScore": 9,
           "maxFreq": 100,
           "drillScore": 9,
-          "capacity": 150,
+          "capacity": 250,
           "rtier": "Premium",
           "app": "Yes",
           "level": "Advanced",
-          "price": 1400,
+          "price": 1600,
           "notes": "CES 2026 floor-standing flagship; AI adapts drills to your performance.",
           "buy": [
             {
@@ -3632,13 +3727,13 @@
           "brand": "Pongbot",
           "model": "Omni S Pro",
           "spinScore": 8,
-          "maxFreq": 95,
+          "maxFreq": 90,
           "drillScore": 8,
-          "capacity": 120,
+          "capacity": 250,
           "rtier": "Mid-range",
           "app": "Yes",
           "level": "Intermediate",
-          "price": 800,
+          "price": 1250,
           "notes": "Clamp-mount design with AI-driven rhythmic training.",
           "buy": [
             {
@@ -3669,11 +3764,11 @@
           "spinScore": 9,
           "maxFreq": 90,
           "drillScore": 8,
-          "capacity": 100,
+          "capacity": 150,
           "rtier": "Mid-range",
           "app": "Yes",
           "level": "Intermediate",
-          "price": 380,
+          "price": 320,
           "notes": "Fits in a backpack; 264 coach-designed drills. Widely rated best value under $400.",
           "buy": [
             {
@@ -3810,7 +3905,13 @@
           "level": "Beginner",
           "price": 250,
           "notes": "Recycling net at a budget price — long sessions without reloading.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B07PXD7JY2"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -3862,7 +3963,7 @@
           "rtier": "Entry",
           "app": "No",
           "level": "Beginner",
-          "price": 100,
+          "price": 195,
           "notes": "Ultra-simple and portable; needs tweaking for consistency.",
           "buy": [
             {
@@ -3912,7 +4013,13 @@
           "level": "Beginner",
           "price": 150,
           "notes": "~200-ball recycling system and 2-year warranty at an entry price.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B0CKSHFHVD"
+            }
+          ],
           "image": null,
           "videos": [],
           "status": "active",
