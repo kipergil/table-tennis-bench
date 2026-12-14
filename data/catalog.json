@@ -877,7 +877,7 @@
             {
               "name": "Paddle Palace",
               "region": "US",
-              "url": "https://www.paddlepalace.com/Donic-Bluefire-M1/productinfo/RDBM1/"
+              "url": "https://www.paddlepalace.com/products/donic-bluefire-m1-rubber"
             },
             {
               "name": "TableTennisStore",
@@ -1998,7 +1998,7 @@
           "control": 9.5,
           "ittf": "Yes",
           "level": "Beginner",
-          "price": 35,
+          "price": 40,
           "notes": "The most recommended beginner bat in the UK. CJ8000 rubbers prioritise spin and control over speed.",
           "buy": [
             {
@@ -2030,13 +2030,18 @@
           "control": 9,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 45,
+          "price": 50,
           "notes": "Step-up from the Expert with more pace while keeping the control-first philosophy.",
           "buy": [
             {
               "name": "Palio ETT (UK)",
               "region": "UK / Global",
               "url": "https://palioett.com/product/palio-master-3-bat-case-expert-table-tennis/"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07V2L8ZVN"
             }
           ],
           "image": {
@@ -2064,6 +2069,11 @@
               "name": "Palio ETT (UK)",
               "region": "UK / Global",
               "url": "https://palioett.com/product/palio-legend-3-bat-case-expert-table-tennis/"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07V2LDDBS"
             }
           ],
           "image": {
@@ -2091,6 +2101,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/stiga-pro-carbon-superior-quality-table-tennis-racket"
+            },
+            {
+              "name": "STIGA US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-pro-carbon-table-tennis-racket"
             }
           ],
           "image": {
@@ -2119,7 +2134,18 @@
           "level": "Beginner",
           "price": 45,
           "notes": "Best-selling all-round performance bat in the US; lighter and more controlled than the Pro Carbon.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "STIGA US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-evolution-table-tennis-racket"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B00EFY9F1C"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -2145,13 +2171,18 @@
           "control": 8.5,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 70,
+          "price": 52,
           "notes": "Carbon-fibre pre-made with genuine Butterfly rubbers — closest big-brand feel to a custom bat.",
           "buy": [
             {
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-timo-boll-cf-2000-racket"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B008N83XWI"
             }
           ],
           "image": {
@@ -2172,7 +2203,7 @@
           "control": 9.5,
           "ittf": "No",
           "level": "Beginner",
-          "price": 30,
+          "price": 35,
           "notes": "Stylish recreational starter. Control-heavy; great for family/office tables.",
           "buy": [
             {
@@ -2206,11 +2237,11 @@
           "ittf": "Yes",
           "level": "Beginner",
           "price": 40,
-          "notes": "The sweet spot of the JET range for improving casual players.",
+          "notes": "The sweet spot of the JET range for improving casual players. Discontinued by Killerspin; the JET600 SPIN N2 is the nearest current model.",
           "buy": [],
           "image": null,
           "videos": [],
-          "status": "active",
+          "status": "discontinued",
           "lastReviewed": "2026-07-01"
         },
         {
@@ -2222,13 +2253,18 @@
           "control": 8,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 60,
+          "price": 90,
           "notes": "Spin-oriented mid-tier JET; popular first \"serious\" bat in North America.",
           "buy": [
             {
               "name": "Killerspin Official",
               "region": "US",
               "url": "https://www.killerspin.com/products/jet600-ping-pong-paddle"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B002TX6SA2"
             }
           ],
           "image": {
@@ -2256,6 +2292,11 @@
               "name": "Killerspin Official",
               "region": "US",
               "url": "https://www.killerspin.com/products/jet800"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B0085TX43S"
             }
           ],
           "image": {
@@ -2282,13 +2323,13 @@
           "control": 7.5,
           "ittf": "Yes",
           "level": "Advanced",
-          "price": 100,
+          "price": 70,
           "notes": "Pre-assembled with Rhyzm-tech rubbers — one of the fastest ready-made bats sold.",
           "buy": [
             {
               "name": "Amazon",
               "region": "US / Global",
-              "url": "https://www.amazon.com/JOOLA-Infinity-Overdrive-Professional-Performance/dp/B0B94GKV6F"
+              "url": "https://www.amazon.com/JOOLA-Infinity-Overdrive-Professional-Performance/dp/B08T3F3Y6T"
             },
             {
               "name": "JOOLA Official",
@@ -2320,9 +2361,20 @@
           "control": 9,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 55,
+          "price": 65,
           "notes": "UK-designed custom-quality pre-made: proper blade, proper rubbers, club-ready out of the box.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Eastfield Co",
+              "region": "UK / Global",
+              "url": "https://eastfieldco.com/products/allround-bat"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B01M037GDB"
+            }
+          ],
           "image": null,
           "videos": [],
           "status": "active",
@@ -3064,9 +3116,20 @@
           "durability": 8.5,
           "consistency": 8.8,
           "level": "Training",
-          "price": 1.1,
+          "price": 0.75,
           "notes": "The training ball of choice for serious clubs — near-3-star feel at half the price.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/nittaku-j-top-clean-training-ball-40-bulk-pack-10-dozen"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/nittaku-j-top-training-40-60pcs-seam"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/nittaku-jtop-40-plus-training.jpg",
             "source": "Revspin",
@@ -3114,13 +3177,18 @@
           "durability": 7,
           "consistency": 9.3,
           "level": "Tournament",
-          "price": 1.9,
+          "price": 1.2,
           "notes": "The official ball of most ITTF/WTT pro events. Plays true; breaks more often than rivals.",
           "buy": [
             {
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?pid=dhs-3-star-d40p-10"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B0GQZGXB98"
             }
           ],
           "image": {
@@ -3148,9 +3216,20 @@
           "durability": 6.5,
           "consistency": 7.8,
           "level": "Training",
-          "price": 0.6,
+          "price": 0.45,
           "notes": "Cheap multiball fodder with the DHS feel. Expect variance and breakage in the bucket.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/dhs-d40-1-120-balls-seam"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07X7N35VV"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/dhs-40-plus-1-star.jpg",
             "source": "Revspin",
@@ -3203,9 +3282,20 @@
           "durability": 8.5,
           "consistency": 9,
           "level": "Club / tournament",
-          "price": 1.6,
+          "price": 2.5,
           "notes": "Tougher, slightly cheaper sibling of the A40+ — great club match ball.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-r40-3-star-table-tennis-ball-12-pack"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/butterfly-3-r40-ittf-ball-3pcs-box"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/butterfly-3-star-r40-plus.png",
             "source": "Revspin",
@@ -3233,7 +3323,13 @@
           "level": "Tournament / club",
           "price": 1.3,
           "notes": "Former WTT ball with a slightly softer feel. Excellent value for sanctioned play.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/double-fish-v40-3-ittf-10-balls-seam"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/double-fish-v40-plus-3-star-wtt.jpg",
             "source": "Revspin",
@@ -3261,7 +3357,18 @@
           "level": "Tournament / club",
           "price": 1.5,
           "notes": "German brand favourite in European leagues; consistent and competitively priced.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/gewo-ball-select-pro-40-three-star-table-tennis-ball-72-pack"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07BQQQJPQ"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/gewo-select-pro-40-plus----.jpg",
             "source": "Revspin",
@@ -3289,7 +3396,18 @@
           "level": "Club",
           "price": 1.4,
           "notes": "JOOLA's top competition ball, common in US leagues and tournaments.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "JOOLA Official",
+              "region": "US",
+              "url": "https://joola.com/products/prime-3-star-abs-table-tennis-balls"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/joola-prime-3-seam-40-6-balls"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/joola-prime.jpg",
             "source": "Revspin",
@@ -3331,9 +3449,20 @@
           "durability": 7.5,
           "consistency": 8.7,
           "level": "Club",
-          "price": 1.2,
+          "price": 1.5,
           "notes": "Accessible 3-star sold widely in retail; fine for club night, a step below Nittaku/DHS in feel.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/stiga-3-star-perform-40-ball"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/stiga-3-star-perform-40-table-tennis-balls-bulk-pack-100-count"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/stiga-perform-40-plus-abs.jpg",
             "source": "Revspin",
@@ -3376,6 +3505,35 @@
           ],
           "status": "active",
           "lastReviewed": "2026-07-01"
+        },
+        {
+          "id": "dhsrs40",
+          "brand": "DHS",
+          "model": "RS40+ WTT 3-Star",
+          "stars": "3★",
+          "build": "Seamed",
+          "ittf": "Yes",
+          "durability": 6.5,
+          "consistency": 9.3,
+          "level": "Tournament",
+          "price": 2.5,
+          "notes": "DHS's newest WTT-branded match ball, made partly from recycled plastic. Very round with a tight weight spread in testing; early users say it cracks sooner than older DHS 3-stars.",
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/dhs-rs40-wtt-balls"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/dhs-rs40-3-wtt-ittf-6-balls-seam"
+            }
+          ],
+          "image": null,
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
