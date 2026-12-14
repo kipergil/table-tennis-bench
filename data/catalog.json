@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29",
+    "updated": "2026-12-14",
     "currency": "USD"
   },
   "categories": {
@@ -148,7 +148,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dig05",
@@ -195,7 +195,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dig09c",
@@ -252,7 +252,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "zyre03",
@@ -299,7 +299,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "gla09c",
@@ -361,7 +361,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rozena",
@@ -403,7 +403,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "mxp",
@@ -460,7 +460,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "k3",
@@ -517,7 +517,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "h3neo",
@@ -564,7 +564,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "h3com",
@@ -611,7 +611,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "om8pro",
@@ -653,7 +653,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "vegaeu",
@@ -705,7 +705,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rakza7",
@@ -741,7 +741,7 @@
             {
               "name": "Yasaka Official",
               "region": "Global",
-              "url": "https://yasakatabletennis.com/product/rakza-7"
+              "url": "https://yasakatabletennis.com/products/rakza-7"
             }
           ],
           "image": {
@@ -757,7 +757,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rakzaz",
@@ -799,7 +799,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "fastg1",
@@ -846,7 +846,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bfm1",
@@ -903,7 +903,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dnaxh",
@@ -960,7 +960,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "gearhyper",
@@ -1002,7 +1002,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bigdipper",
@@ -1038,7 +1038,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dynagr",
@@ -1080,7 +1080,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rasr37",
@@ -1109,8 +1109,23 @@
               "url": "https://www.paddlepalace.com/products/andro-rasanter-r37-rubber"
             }
           ],
-          "image": null,
-          "videos": [],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/rubbers/andro-rasanter-r37.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/rubber/andro-rasanter-r37.html"
+          },
+          "videos": [
+            {
+              "id": "RsPBrSHth4s",
+              "title": "【卓球ラバー】RASANTER R37の性能を6項目で勝手にアナトマイズ！【andro】",
+              "channel": "アナトミックエッジ"
+            },
+            {
+              "id": "oBnewdsldKk",
+              "title": "【RASANTER37 andro】ラザンターR37について語ってみた【卓球知恵袋】",
+              "channel": "【卓球動画】WRM-TV [TableTennis]"
+            }
+          ],
           "status": "active",
           "lastReviewed": "2026-12-14"
         }
@@ -1239,7 +1254,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "tballc",
@@ -1294,7 +1309,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "zjalc",
@@ -1328,7 +1343,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "innerforce",
@@ -1362,7 +1377,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "harimoto",
@@ -1397,7 +1412,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "primorac",
@@ -1426,7 +1441,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "korbel",
@@ -1461,7 +1476,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "clipper",
@@ -1501,7 +1516,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "allround",
@@ -1536,7 +1551,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "infinity",
@@ -1570,7 +1585,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "cybershape",
@@ -1604,7 +1619,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "violin",
@@ -1633,7 +1648,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "acoustic",
@@ -1673,7 +1688,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "malin",
@@ -1718,7 +1733,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "swextra",
@@ -1763,7 +1778,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "hl5",
@@ -1813,7 +1828,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "ashwood",
@@ -1836,7 +1851,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "fextra",
@@ -1865,7 +1880,7 @@
             }
           ],
           "status": "discontinued",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "mythcarbon",
@@ -1897,7 +1912,11 @@
               "url": "https://tabletennis11.com/en/38137-yasaka-myth-carbon"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/blades/yasaka-myth-carbon.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/blade/yasaka-myth-carbon.html"
+          },
           "videos": [],
           "status": "active",
           "lastReviewed": "2026-12-14"
@@ -1927,8 +1946,18 @@
               "url": "https://tabletennis11.com/en/dhs-hurricane-301"
             }
           ],
-          "image": null,
-          "videos": [],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/blades/dhs-hurricane-301.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/blade/dhs-hurricane-301.html"
+          },
+          "videos": [
+            {
+              "id": "A4bx_uGnATI",
+              "title": "Review Hurricane 301 with Evolution MX-P 50°+ MX-P | PingpongThaibaan (เปลี่ยนยางไม้น้องเป้)",
+              "channel": "ปิงปองไทบ้าน PingpongThaibaan"
+            }
+          ],
           "status": "active",
           "lastReviewed": "2026-12-14"
         }
@@ -2019,7 +2048,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "paliomas",
@@ -2051,7 +2080,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "palioleg",
@@ -2083,7 +2112,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "stigaproc",
@@ -2121,7 +2150,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "stigaevo",
@@ -2146,7 +2175,11 @@
               "url": "https://www.amazon.com/dp/B00EFY9F1C"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://www.stigaus.com/cdn/shop/files/batch-1-stiga-evolution-table-tennis-racket__t1281-1_1.jpg?v=1760558011",
+            "source": "STIGA US",
+            "page": "https://www.stigaus.com/products/stiga-evolution-table-tennis-racket"
+          },
           "videos": [
             {
               "id": "3ib0Mqs3uKY",
@@ -2160,7 +2193,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "tbcf2000",
@@ -2192,7 +2225,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet200",
@@ -2225,7 +2258,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet400",
@@ -2242,7 +2275,7 @@
           "image": null,
           "videos": [],
           "status": "discontinued",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet600",
@@ -2274,7 +2307,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet800",
@@ -2312,7 +2345,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joolainf",
@@ -2350,7 +2383,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "eastallr",
@@ -2375,10 +2408,14 @@
               "url": "https://www.amazon.com/dp/B01M037GDB"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://eastfieldco.com/cdn/shop/products/IMG_3473_grande.JPG?v=1478798657",
+            "source": "Eastfield Co",
+            "page": "https://eastfieldco.com/products/allround-bat"
+          },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -2502,7 +2539,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "europa25",
@@ -2542,7 +2579,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "playback19",
@@ -2576,7 +2613,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "inside15",
@@ -2607,7 +2644,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "tour2500",
@@ -2642,7 +2679,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "novadx",
@@ -2677,7 +2714,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "advantage",
@@ -2699,7 +2736,11 @@
               "url": "https://www.stigaus.com/products/stiga-advantage-pro-table-tennis-table"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://www.stigaus.com/cdn/shop/files/STIGA_Advantage_Pro_Table_Tennis_Table_-_Indoor_T8581W_01.jpg?v=1793636367",
+            "source": "Stiga US",
+            "page": "https://www.stigaus.com/products/stiga-advantage-pro-table-tennis-table"
+          },
           "videos": [
             {
               "id": "csfMs0xhLn0",
@@ -2713,7 +2754,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "eliteroller",
@@ -2732,7 +2773,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "spacesaver",
@@ -2759,10 +2800,14 @@
               "url": "https://www.amazon.com/dp/B01JMTDZ56"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://www.stigaus.com/cdn/shop/files/batch-1-stiga-space-saver-table-tennis-table__t8460w_1_752e4b85-97b3-4e92-957d-adf9dbab5b6b.jpg?v=1760556386",
+            "source": "Stiga US",
+            "page": "https://www.stigaus.com/products/stiga-space-saver-table-tennis-table"
+          },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "c500m",
@@ -2802,7 +2847,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "c700x",
@@ -2829,10 +2874,14 @@
               "url": "https://www.amazon.com/dp/B08P3V12BR"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://tabletennisstore.us/cdn/shop/files/cornilleau-700x-outdoor-table-tennis-table-black.jpg?crop=center&height=630&v=1779204370&width=1200",
+            "source": "TableTennisStore",
+            "page": "https://tabletennisstore.us/products/cornilleau-700x-outdoor-table-tennis-table"
+          },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "delhi25",
@@ -2866,7 +2915,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "kettler10",
@@ -2901,7 +2950,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "myt7",
@@ -2920,7 +2969,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "compact19",
@@ -2947,7 +2996,11 @@
               "url": "https://tabletennisstore.us/products/butterfly-compact-19-table-tennis-table"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://tabletennisstore.us/cdn/shop/files/butterfly-compact-19-table-tennis-table-blue-green-top.jpg?crop=center&height=630&v=1759506728&width=1200",
+            "source": "TableTennisStore",
+            "page": "https://tabletennisstore.us/products/butterfly-compact-19-table-tennis-table"
+          },
           "videos": [
             {
               "id": "0CwRFSSkjfM",
@@ -2961,7 +3014,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "waldner25",
@@ -2993,7 +3046,11 @@
               "url": "https://www.amazon.com/dp/B00GO5XEWQ"
             }
           ],
-          "image": null,
+          "image": {
+            "url": "https://www.paddlepalace.com/cdn/shop/files/TDWCL-donic-waldner-25-table-1.jpg?v=1776288508",
+            "source": "Paddle Palace",
+            "page": "https://www.paddlepalace.com/products/donic-waldner-classic-25-table"
+          },
           "videos": [],
           "status": "active",
           "lastReviewed": "2026-12-14"
@@ -3104,7 +3161,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "nitjtop",
@@ -3137,7 +3194,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "xsf3",
@@ -3165,7 +3222,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dhsd40",
@@ -3204,7 +3261,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dhs1s",
@@ -3237,7 +3294,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bfa40",
@@ -3270,7 +3327,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bfr40",
@@ -3309,7 +3366,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dfv40",
@@ -3343,7 +3400,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "gewosel",
@@ -3382,7 +3439,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joolaprime",
@@ -3415,7 +3472,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joolaflash",
@@ -3437,7 +3494,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "stigaperf",
@@ -3476,7 +3533,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "sanweiabs",
@@ -3504,7 +3561,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dhsrs40",
@@ -3530,8 +3587,18 @@
               "url": "https://tabletennis11.com/en/dhs-rs40-3-wtt-ittf-6-balls-seam"
             }
           ],
-          "image": null,
-          "videos": [],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/balls/dhs-rs40-plus-wtt-3-star.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/balls/dhs-rs40-plus-wtt-3-star.html"
+          },
+          "videos": [
+            {
+              "id": "etcsNvg7S_c",
+              "title": "Сравнил DHS RS 40+ c DHS DJ40+ WTT! Мячи  из переработанного пластика!",
+              "channel": "Илья Ронин \"RONING TEAM\""
+            }
+          ],
           "status": "active",
           "lastReviewed": "2026-12-14"
         }
@@ -3658,7 +3725,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "amicus-expert",
@@ -3698,7 +3765,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pp-omega",
@@ -3753,7 +3820,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pp-alpha",
@@ -3793,7 +3860,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pp-delta",
@@ -3838,7 +3905,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pb-halo",
@@ -3878,7 +3945,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pb-omni",
@@ -3913,7 +3980,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pb-nova",
@@ -3958,7 +4025,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "newgy-2055",
@@ -4003,7 +4070,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "newgy-1055",
@@ -4048,7 +4115,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "suz-s201",
@@ -4079,7 +4146,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joola-v300",
@@ -4106,9 +4173,20 @@
             "source": "JOOLA Official",
             "page": "https://joola.com/products/ipong-v300-table-tennis-training-robot"
           },
-          "videos": [],
+          "videos": [
+            {
+              "id": "ShE6NyWIjvY",
+              "title": "iPong V300 Honest Review",
+              "channel": "Tony Sticks"
+            },
+            {
+              "id": "WioGMfzYCzc",
+              "title": "IPONG V300 TABLE TENNIS ROBOT | LEARN TABLE TENNIS | STREET PONGERS 🏓",
+              "channel": "Street Pongers Table Tennis"
+            }
+          ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joola-ipong",
@@ -4137,7 +4215,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "zxmoto",
@@ -4156,7 +4234,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "waymark",
@@ -4181,7 +4259,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         }
       ]
     }
