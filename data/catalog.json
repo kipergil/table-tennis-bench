@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-29",
+    "updated": "2026-12-14",
     "currency": "USD"
   },
   "categories": {
@@ -95,8 +95,8 @@
           "type": "Tensor",
           "speed": 9.3,
           "spin": 9.5,
-          "control": 8.7,
-          "durability": 6.5,
+          "control": 8.5,
+          "durability": 6.8,
           "hardness": "Medium-hard (36°)",
           "throw": "High",
           "side": "Both",
@@ -115,11 +115,6 @@
               "url": "https://www.megaspin.net/store/default.asp?pid=b-tenergy-05"
             },
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-tenergy-05"
-            },
-            {
               "name": "Butterfly Official",
               "region": "US",
               "url": "https://shop.butterflyonline.com/tenergy-05"
@@ -128,6 +123,11 @@
               "name": "Racket Supply",
               "region": "US",
               "url": "https://www.racketsupply.com/Butterfly-Tenergy-05-Table-Tennis-Rubber-p/butterfly-tenergy05.htm"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-tenergy-05-rubber"
             }
           ],
           "image": {
@@ -148,28 +148,33 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dig05",
           "brand": "Butterfly",
           "model": "Dignics 05",
           "type": "Tensor",
-          "speed": 9.5,
+          "speed": 9.3,
           "spin": 9.6,
           "control": 8.8,
-          "durability": 7.5,
+          "durability": 7.8,
           "hardness": "Hard (40°)",
           "throw": "High",
           "side": "Both",
           "level": "Advanced",
-          "price": 105,
+          "price": 95,
           "notes": "Tenergy evolved: Spring Sponge X gives more gears and better durability. Merciless for weaker technique.",
           "buy": [
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-dignics"
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-dignics-05"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-dignics-05-rubber"
             }
           ],
           "image": {
@@ -190,14 +195,14 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dig09c",
           "brand": "Butterfly",
           "model": "Dignics 09C",
           "type": "Hybrid",
-          "speed": 9.2,
+          "speed": 9.0,
           "spin": 9.7,
           "control": 8.9,
           "durability": 7.5,
@@ -205,18 +210,13 @@
           "throw": "Medium-high",
           "side": "Forehand",
           "level": "Advanced",
-          "price": 105,
+          "price": 95,
           "notes": "Tacky topsheet + tensor sponge. Used by many pros; devastating serves and opening loops.",
           "buy": [
             {
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/default.asp?pid=b-dignics-09c"
-            },
-            {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-dignics-09c"
             },
             {
               "name": "Butterfly Official",
@@ -227,6 +227,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-dignics-09c"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-dignics-09c-rubber"
             }
           ],
           "image": {
@@ -247,7 +252,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "zyre03",
@@ -294,7 +299,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "gla09c",
@@ -325,7 +330,7 @@
             {
               "name": "TableTennisStore",
               "region": "US",
-              "url": "https://tabletennisstore.us/products/butterfly-glayzer-09c-offensive-table-tennis-rubber"
+              "url": "https://tabletennisstore.us/products/butterfly-glayzer-09c"
             },
             {
               "name": "Nishohi",
@@ -333,9 +338,9 @@
               "url": "https://www.nishohi.com/us/butterfly-glayzer-09c"
             },
             {
-              "name": "Target",
+              "name": "Paddle Palace",
               "region": "US",
-              "url": "https://www.target.com/p/butterfly-glayzer-09c-1-9-red/-/A-94143178"
+              "url": "https://www.paddlepalace.com/products/butterfly-glayzer-09c-rubber"
             }
           ],
           "image": {
@@ -356,7 +361,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rozena",
@@ -364,14 +369,14 @@
           "model": "Rozena",
           "type": "Tensor",
           "speed": 8.8,
-          "spin": 8.9,
-          "control": 9.1,
+          "spin": 8.6,
+          "control": 8.9,
           "durability": 7,
           "hardness": "Medium (35°)",
           "throw": "Medium-high",
           "side": "Both",
           "level": "Intermediate",
-          "price": 55,
+          "price": 40,
           "notes": "Forgiving \"tolerance\" tensor — Tenergy-lite with a wider sweet spot. Great first serious rubber.",
           "buy": [
             {
@@ -398,7 +403,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "mxp",
@@ -455,7 +460,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "k3",
@@ -476,7 +481,7 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/tibhar-hybrid-k3"
+              "url": "https://tabletennis11.com/en/tibhar-hybrid-k3"
             },
             {
               "name": "Megaspin",
@@ -487,6 +492,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/tibhar-hybrid-k3-table-tennis-rubber"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/tibhar-hybrid-k3-rubber"
             }
           ],
           "image": {
@@ -507,7 +517,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "h3neo",
@@ -517,12 +527,12 @@
           "speed": 8.3,
           "spin": 9.6,
           "control": 8.8,
-          "durability": 8.5,
+          "durability": 8.2,
           "hardness": "Hard (39–40°)",
           "throw": "Medium",
           "side": "Forehand",
           "level": "Advanced",
-          "price": 25,
+          "price": 30,
           "notes": "The Chinese national forehand. Unmatched spin on serves and loops but demands full-body technique.",
           "buy": [
             {
@@ -554,7 +564,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "h3com",
@@ -562,16 +572,27 @@
           "model": "Hurricane 3 (Commercial)",
           "type": "Tacky",
           "speed": 7.8,
-          "spin": 9.4,
+          "spin": 9.1,
           "control": 8.9,
-          "durability": 8.5,
+          "durability": 8.2,
           "hardness": "Hard (39–41°)",
           "throw": "Medium",
           "side": "Forehand",
           "level": "Intermediate",
-          "price": 18,
+          "price": 28,
           "notes": "Cheapest route into tacky Chinese rubber. Slow unless boosted; superb for learning spin.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/dhs-hurricane-3-rubber"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/dhs-hurricane-3-inverted-39-medium"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/rubbers/dhs-hurricane-3-provincial.jpg",
             "source": "Revspin",
@@ -590,7 +611,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "om8pro",
@@ -611,7 +632,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/xiom-omega-viii-pro"
+              "url": "https://tabletennis11.com/en/xiom-omega-viii-pro"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/omega-8-viii-pro-1"
             }
           ],
           "image": {
@@ -627,7 +653,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "vegaeu",
@@ -679,7 +705,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rakza7",
@@ -694,7 +720,7 @@
           "throw": "Medium-high",
           "side": "Both",
           "level": "Intermediate",
-          "price": 45,
+          "price": 53,
           "notes": "Durable all-round tensor with a loyal following. Excellent value workhorse for club players.",
           "buy": [
             {
@@ -715,7 +741,7 @@
             {
               "name": "Yasaka Official",
               "region": "Global",
-              "url": "https://yasakatabletennis.com/product/rakza-7"
+              "url": "https://yasakatabletennis.com/products/rakza-7"
             }
           ],
           "image": {
@@ -731,7 +757,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "rakzaz",
@@ -740,7 +766,7 @@
           "type": "Hybrid",
           "speed": 8.8,
           "spin": 9.4,
-          "control": 8.8,
+          "control": 9.0,
           "durability": 8,
           "hardness": "Hard (50°)",
           "throw": "Medium",
@@ -752,7 +778,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/yasaka-rakza-z"
+              "url": "https://tabletennis11.com/en/yasaka-rakza-z"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/yasaka-rakza-z-offensive-table-tennis-rubber"
             }
           ],
           "image": {
@@ -768,7 +799,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "fastg1",
@@ -815,7 +846,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bfm1",
@@ -841,12 +872,17 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/donic-bluefire-m1"
+              "url": "https://tabletennis11.com/en/donic-bluefire-m1"
             },
             {
               "name": "Paddle Palace",
               "region": "US",
-              "url": "https://www.paddlepalace.com/Donic-Bluefire-M1/productinfo/RDBM1/"
+              "url": "https://www.paddlepalace.com/products/donic-bluefire-m1-rubber"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/donic-bluefire-m1-high-tension-rubber"
             }
           ],
           "image": {
@@ -867,7 +903,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dnaxh",
@@ -882,13 +918,13 @@
           "throw": "Medium",
           "side": "Forehand",
           "level": "Advanced",
-          "price": 60,
+          "price": 78,
           "notes": "European-made hybrid used by Stiga pros; safe pick if you want ESN feel with tack.",
           "buy": [
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/stiga-dna-hybrid-xh"
+              "url": "https://tabletennis11.com/en/stiga-dna-hybrid-xh"
             },
             {
               "name": "Stiga Official",
@@ -898,7 +934,7 @@
             {
               "name": "TableTennisStore",
               "region": "US",
-              "url": "https://tabletennisstore.us/products/stiga-dna-hybrid-xh-offensive-table-tennis-rubber"
+              "url": "https://tabletennisstore.us/products/stiga-dna-hybrid-xh"
             },
             {
               "name": "TT-Maximum",
@@ -924,7 +960,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "gearhyper",
@@ -966,7 +1002,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bigdipper",
@@ -1002,7 +1038,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dynagr",
@@ -1017,7 +1053,7 @@
           "throw": "Medium-high",
           "side": "Both",
           "level": "Advanced",
-          "price": 70,
+          "price": 60,
           "notes": "Thick-sponge, thin-topsheet design that's a dream to topspin with. Fast but not wild.",
           "buy": [
             {
@@ -1044,7 +1080,54 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
+        },
+        {
+          "id": "rasr37",
+          "brand": "Andro",
+          "model": "Rasanter R37",
+          "type": "Tensor",
+          "speed": 8.7,
+          "spin": 9.1,
+          "control": 9.4,
+          "durability": 7.8,
+          "hardness": "Soft (37°)",
+          "throw": "Medium-high",
+          "side": "Both",
+          "level": "Beginner",
+          "price": 53,
+          "notes": "Softest Rasanter: a forgiving, control-first tensor that still spins well. Good first step up from Vega-class rubbers; short of pace for hard hitters.",
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/andro-rasanter-r37"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/andro-rasanter-r37-rubber"
+            }
+          ],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/rubbers/andro-rasanter-r37.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/rubber/andro-rasanter-r37.html"
+          },
+          "videos": [
+            {
+              "id": "RsPBrSHth4s",
+              "title": "【卓球ラバー】RASANTER R37の性能を6項目で勝手にアナトマイズ！【andro】",
+              "channel": "アナトミックエッジ"
+            },
+            {
+              "id": "oBnewdsldKk",
+              "title": "【RASANTER37 andro】ラザンターR37について語ってみた【卓球知恵袋】",
+              "channel": "【卓球動画】WRM-TV [TableTennis]"
+            }
+          ],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -1143,9 +1226,14 @@
               "url": "https://bribartt.co.uk/product/butterfly-viscaria-table-tennis-blade/"
             },
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-viscaria"
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/viscaria-blade-7669p"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-viscaria-shakehand-blade"
             }
           ],
           "image": {
@@ -1166,7 +1254,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "tballc",
@@ -1188,11 +1276,6 @@
               "url": "https://www.megaspin.net/store/default.asp?pid=b-timo-boll-alc"
             },
             {
-              "name": "TableTennis11",
-              "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/butterfly-timo-boll-alc"
-            },
-            {
               "name": "Butterfly Official",
               "region": "US",
               "url": "https://shop.butterflyonline.com/timo-boll-alc"
@@ -1201,6 +1284,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-timo-boll-alc-offensive-table-tennis-blade"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-timo-boll-alc-shakehand-blade"
             }
           ],
           "image": {
@@ -1221,7 +1309,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "zjalc",
@@ -1255,7 +1343,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "innerforce",
@@ -1289,7 +1377,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "harimoto",
@@ -1324,7 +1412,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "primorac",
@@ -1337,7 +1425,7 @@
           "weight": "~85 g",
           "cls": "ALL+",
           "level": "Intermediate",
-          "price": 90,
+          "price": 75,
           "notes": "Legendary 5-ply that keeps the ball on the racket longer for feel and control.",
           "buy": [],
           "image": {
@@ -1353,7 +1441,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "korbel",
@@ -1366,7 +1454,7 @@
           "weight": "~88 g",
           "cls": "OFF-",
           "level": "Intermediate",
-          "price": 60,
+          "price": 70,
           "notes": "The classic 5-ply looping blade — Harimoto famously used it for years growing up.",
           "buy": [
             {
@@ -1388,7 +1476,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "clipper",
@@ -1428,7 +1516,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "allround",
@@ -1447,7 +1535,7 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/stiga-allround-classic"
+              "url": "https://tabletennis11.com/en/stiga-allround-classic"
             }
           ],
           "image": {
@@ -1463,7 +1551,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "infinity",
@@ -1476,8 +1564,8 @@
           "weight": "~85 g",
           "cls": "OFF",
           "level": "Intermediate",
-          "price": 60,
-          "notes": "Hand-selected veneers with surprising speed for all-wood. Big value at ~$60.",
+          "price": 100,
+          "notes": "Hand-selected veneers with surprising speed for all-wood.",
           "buy": [],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/stiga-eternity-vps-v.jpg",
@@ -1497,7 +1585,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "cybershape",
@@ -1531,7 +1619,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "violin",
@@ -1560,7 +1648,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "acoustic",
@@ -1573,7 +1661,7 @@
           "weight": "~88 g",
           "cls": "OFF-",
           "level": "Advanced",
-          "price": 140,
+          "price": 165,
           "notes": "Violin's slightly thicker, more stable sibling. Beautiful woody feedback.",
           "buy": [
             {
@@ -1584,7 +1672,7 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/nittaku-acoustic"
+              "url": "https://tabletennis11.com/en/nittaku-acoustic"
             }
           ],
           "image": {
@@ -1600,7 +1688,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "malin",
@@ -1613,8 +1701,8 @@
           "weight": "~86 g",
           "cls": "OFF-",
           "level": "Intermediate",
-          "price": 40,
-          "notes": "Iconic budget 5-ply — a touch faster than Yasaka Offensive. Massive bang for buck.",
+          "price": 65,
+          "notes": "Iconic 5-ply — a touch faster than Yasaka Offensive. Yasaka now sells it as Myth Extra Offensive (same blade, ~$79).",
           "buy": [
             {
               "name": "TableTennis11",
@@ -1645,7 +1733,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "swextra",
@@ -1664,17 +1752,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/yasaka-sweden-extra"
+              "url": "https://tabletennis11.com/en/yasaka-sweden-extra"
             },
             {
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?ar=1&pid=y-sweden-ex&rs=u"
-            },
-            {
-              "name": "DHS Official",
-              "region": "Global",
-              "url": "https://dhs-tt.com/dhs_en/yasaka-sweden-extra"
             }
           ],
           "image": {
@@ -1695,7 +1778,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "hl5",
@@ -1708,7 +1791,7 @@
           "weight": "~90 g",
           "cls": "OFF+",
           "level": "Advanced",
-          "price": 180,
+          "price": 240,
           "notes": "Ma Long's blade. Stiff, powerful, built for Hurricane rubbers and full-power loops.",
           "buy": [
             {
@@ -1719,12 +1802,12 @@
             {
               "name": "TableTennis11",
               "region": "EU / Global",
-              "url": "https://www.tabletennis11.com/other_eng/dhs-hurricane-long-5"
+              "url": "https://tabletennis11.com/en/dhs-hurricane-long-5"
             },
             {
               "name": "Paddle Palace",
               "region": "US",
-              "url": "https://www.paddlepalace.com/DHS-Hurricane-Long-5/productinfo/SCHL5/"
+              "url": "https://www.paddlepalace.com/products/dhs-hurricane-long-5-shakehand-blade"
             }
           ],
           "image": {
@@ -1745,7 +1828,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "ashwood",
@@ -1768,7 +1851,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "fextra",
@@ -1797,7 +1880,86 @@
             }
           ],
           "status": "discontinued",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
+        },
+        {
+          "id": "mythcarbon",
+          "brand": "Yasaka",
+          "model": "Myth Carbon",
+          "comp": "Carbon composite",
+          "plies": "5+2",
+          "speed": 8.7,
+          "control": 8.5,
+          "weight": "~86 g",
+          "cls": "OFF",
+          "level": "Intermediate",
+          "price": 95,
+          "notes": "The former Ma Lin Carbon, renamed in Yasaka's Myth series. Carbon-fleece layers next to the core give extra pace with a softer, woodier touch; a common first carbon blade.",
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/yasaka-myth-carbon"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/yasaka-myth-carbon-shakehand-blade"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/38137-yasaka-myth-carbon"
+            }
+          ],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/blades/yasaka-myth-carbon.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/blade/yasaka-myth-carbon.html"
+          },
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
+        },
+        {
+          "id": "h301",
+          "brand": "DHS",
+          "model": "Hurricane 301",
+          "comp": "Carbon composite",
+          "plies": "5+2",
+          "speed": 8.7,
+          "control": 8.9,
+          "weight": "~89 g",
+          "cls": "OFF",
+          "level": "Intermediate",
+          "price": 80,
+          "notes": "The Hurricane Long 5's budget little brother: fibre layers next to the core give a soft touch short and extra power on big loops.",
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/dhs-hurricane-301-shakehand-blade"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/dhs-hurricane-301"
+            }
+          ],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/blades/dhs-hurricane-301.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/blade/dhs-hurricane-301.html"
+          },
+          "videos": [
+            {
+              "id": "A4bx_uGnATI",
+              "title": "Review Hurricane 301 with Evolution MX-P 50°+ MX-P | PingpongThaibaan (เปลี่ยนยางไม้น้องเป้)",
+              "channel": "ปิงปองไทบ้าน PingpongThaibaan"
+            }
+          ],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -1865,7 +2027,7 @@
           "control": 9.5,
           "ittf": "Yes",
           "level": "Beginner",
-          "price": 35,
+          "price": 40,
           "notes": "The most recommended beginner bat in the UK. CJ8000 rubbers prioritise spin and control over speed.",
           "buy": [
             {
@@ -1886,7 +2048,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "paliomas",
@@ -1897,13 +2059,18 @@
           "control": 9,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 45,
+          "price": 50,
           "notes": "Step-up from the Expert with more pace while keeping the control-first philosophy.",
           "buy": [
             {
               "name": "Palio ETT (UK)",
               "region": "UK / Global",
               "url": "https://palioett.com/product/palio-master-3-bat-case-expert-table-tennis/"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07V2L8ZVN"
             }
           ],
           "image": {
@@ -1913,7 +2080,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "palioleg",
@@ -1931,6 +2098,11 @@
               "name": "Palio ETT (UK)",
               "region": "UK / Global",
               "url": "https://palioett.com/product/palio-legend-3-bat-case-expert-table-tennis/"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07V2LDDBS"
             }
           ],
           "image": {
@@ -1940,7 +2112,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "stigaproc",
@@ -1958,6 +2130,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/stiga-pro-carbon-superior-quality-table-tennis-racket"
+            },
+            {
+              "name": "STIGA US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-pro-carbon-table-tennis-racket"
             }
           ],
           "image": {
@@ -1973,7 +2150,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "stigaevo",
@@ -1986,8 +2163,23 @@
           "level": "Beginner",
           "price": 45,
           "notes": "Best-selling all-round performance bat in the US; lighter and more controlled than the Pro Carbon.",
-          "buy": [],
-          "image": null,
+          "buy": [
+            {
+              "name": "STIGA US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-evolution-table-tennis-racket"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B00EFY9F1C"
+            }
+          ],
+          "image": {
+            "url": "https://www.stigaus.com/cdn/shop/files/batch-1-stiga-evolution-table-tennis-racket__t1281-1_1.jpg?v=1760558011",
+            "source": "STIGA US",
+            "page": "https://www.stigaus.com/products/stiga-evolution-table-tennis-racket"
+          },
           "videos": [
             {
               "id": "3ib0Mqs3uKY",
@@ -2001,7 +2193,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "tbcf2000",
@@ -2012,13 +2204,18 @@
           "control": 8.5,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 70,
+          "price": 52,
           "notes": "Carbon-fibre pre-made with genuine Butterfly rubbers — closest big-brand feel to a custom bat.",
           "buy": [
             {
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-timo-boll-cf-2000-racket"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B008N83XWI"
             }
           ],
           "image": {
@@ -2028,7 +2225,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet200",
@@ -2039,7 +2236,7 @@
           "control": 9.5,
           "ittf": "No",
           "level": "Beginner",
-          "price": 30,
+          "price": 35,
           "notes": "Stylish recreational starter. Control-heavy; great for family/office tables.",
           "buy": [
             {
@@ -2061,7 +2258,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet400",
@@ -2073,12 +2270,12 @@
           "ittf": "Yes",
           "level": "Beginner",
           "price": 40,
-          "notes": "The sweet spot of the JET range for improving casual players.",
+          "notes": "The sweet spot of the JET range for improving casual players. Discontinued by Killerspin; the JET600 SPIN N2 is the nearest current model.",
           "buy": [],
           "image": null,
           "videos": [],
-          "status": "active",
-          "lastReviewed": "2026-07-01"
+          "status": "discontinued",
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet600",
@@ -2089,13 +2286,18 @@
           "control": 8,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 60,
+          "price": 90,
           "notes": "Spin-oriented mid-tier JET; popular first \"serious\" bat in North America.",
           "buy": [
             {
               "name": "Killerspin Official",
               "region": "US",
               "url": "https://www.killerspin.com/products/jet600-ping-pong-paddle"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B002TX6SA2"
             }
           ],
           "image": {
@@ -2105,7 +2307,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "jet800",
@@ -2123,6 +2325,11 @@
               "name": "Killerspin Official",
               "region": "US",
               "url": "https://www.killerspin.com/products/jet800"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B0085TX43S"
             }
           ],
           "image": {
@@ -2138,7 +2345,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joolainf",
@@ -2149,13 +2356,13 @@
           "control": 7.5,
           "ittf": "Yes",
           "level": "Advanced",
-          "price": 100,
+          "price": 70,
           "notes": "Pre-assembled with Rhyzm-tech rubbers — one of the fastest ready-made bats sold.",
           "buy": [
             {
               "name": "Amazon",
               "region": "US / Global",
-              "url": "https://www.amazon.com/JOOLA-Infinity-Overdrive-Professional-Performance/dp/B0B94GKV6F"
+              "url": "https://www.amazon.com/JOOLA-Infinity-Overdrive-Professional-Performance/dp/B08T3F3Y6T"
             },
             {
               "name": "JOOLA Official",
@@ -2176,7 +2383,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "eastallr",
@@ -2187,13 +2394,28 @@
           "control": 9,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 55,
+          "price": 65,
           "notes": "UK-designed custom-quality pre-made: proper blade, proper rubbers, club-ready out of the box.",
-          "buy": [],
-          "image": null,
+          "buy": [
+            {
+              "name": "Eastfield Co",
+              "region": "UK / Global",
+              "url": "https://eastfieldco.com/products/allround-bat"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B01M037GDB"
+            }
+          ],
+          "image": {
+            "url": "https://eastfieldco.com/cdn/shop/products/IMG_3473_grande.JPG?v=1478798657",
+            "source": "Eastfield Co",
+            "page": "https://eastfieldco.com/products/allround-bat"
+          },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -2280,7 +2502,7 @@
           "sturdiness": 9.5,
           "portability": 8.5,
           "level": "Club / competition",
-          "price": 3200,
+          "price": 2800,
           "notes": "The tournament workhorse seen at national events worldwide. Superb bounce, effortless one-person folding.",
           "buy": [
             {
@@ -2292,6 +2514,11 @@
               "name": "Butterfly Official",
               "region": "US",
               "url": "https://shop.butterflyonline.com/centrefold-25-table"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-centerfold-25-table"
             }
           ],
           "image": {
@@ -2312,7 +2539,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "europa25",
@@ -2352,7 +2579,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "playback19",
@@ -2372,6 +2599,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-playback-19-rollaway-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B000JFKH04"
             }
           ],
           "image": {
@@ -2381,7 +2613,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "inside15",
@@ -2396,7 +2628,13 @@
           "level": "Home",
           "price": 450,
           "notes": "America's best-selling home table. 10-minute assembly, easy fold — bounce is decent, not club-grade.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B002HWNVZK"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -2406,7 +2644,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "tour2500",
@@ -2441,7 +2679,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "novadx",
@@ -2454,7 +2692,7 @@
           "sturdiness": 7.5,
           "portability": 8,
           "level": "Home / garden",
-          "price": 700,
+          "price": 575,
           "notes": "Aluminium-composite outdoor top that shrugs off weather. Lower bounce than indoor boards, as with all outdoor tables.",
           "buy": [
             {
@@ -2476,13 +2714,13 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "advantage",
           "brand": "Stiga",
           "model": "Advantage Pro",
-          "thickness": 19,
+          "thickness": 18,
           "setting": "Indoor",
           "playback": "Yes",
           "ittf": "No",
@@ -2491,8 +2729,18 @@
           "level": "Home / office",
           "price": 600,
           "notes": "Arrives 95% pre-assembled with independent halves. The convenience king of mid-range tables.",
-          "buy": [],
-          "image": null,
+          "buy": [
+            {
+              "name": "Stiga US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-advantage-pro-table-tennis-table"
+            }
+          ],
+          "image": {
+            "url": "https://www.stigaus.com/cdn/shop/files/STIGA_Advantage_Pro_Table_Tennis_Table_-_Indoor_T8581W_01.jpg?v=1793636367",
+            "source": "Stiga US",
+            "page": "https://www.stigaus.com/products/stiga-advantage-pro-table-tennis-table"
+          },
           "videos": [
             {
               "id": "csfMs0xhLn0",
@@ -2506,7 +2754,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "eliteroller",
@@ -2525,7 +2773,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "spacesaver",
@@ -2540,11 +2788,26 @@
           "level": "Small spaces",
           "price": 350,
           "notes": "Three-quarter-size table for flats and offices. Genuine fun where a full table won't fit.",
-          "buy": [],
-          "image": null,
+          "buy": [
+            {
+              "name": "Stiga US",
+              "region": "US",
+              "url": "https://www.stigaus.com/products/stiga-space-saver-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B01JMTDZ56"
+            }
+          ],
+          "image": {
+            "url": "https://www.stigaus.com/cdn/shop/files/batch-1-stiga-space-saver-table-tennis-table__t8460w_1_752e4b85-97b3-4e92-957d-adf9dbab5b6b.jpg?v=1760556386",
+            "source": "Stiga US",
+            "page": "https://www.stigaus.com/products/stiga-space-saver-table-tennis-table"
+          },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "c500m",
@@ -2584,7 +2847,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "c700x",
@@ -2597,13 +2860,28 @@
           "sturdiness": 9.5,
           "portability": 8.5,
           "level": "Garden / clubs",
-          "price": 2000,
+          "price": 2950,
           "notes": "Cornilleau's flagship outdoor: thicker top, best-in-class bounce for an all-weather board.",
-          "buy": [],
-          "image": null,
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/cornilleau-700x-outdoor-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B08P3V12BR"
+            }
+          ],
+          "image": {
+            "url": "https://tabletennisstore.us/cdn/shop/files/cornilleau-700x-outdoor-table-tennis-table-black.jpg?crop=center&height=630&v=1779204370&width=1200",
+            "source": "TableTennisStore",
+            "page": "https://tabletennisstore.us/products/cornilleau-700x-outdoor-table-tennis-table"
+          },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "delhi25",
@@ -2616,13 +2894,18 @@
           "sturdiness": 9,
           "portability": 8,
           "level": "Club / competition",
-          "price": 1600,
+          "price": 2400,
           "notes": "ITTF-approved 25mm used at international events. Big, stable and built for daily club abuse.",
           "buy": [
             {
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/donic-delhi-25-table-tennis-table"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/donic-delhi-25-table"
             }
           ],
           "image": {
@@ -2632,7 +2915,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "kettler10",
@@ -2667,7 +2950,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "myt7",
@@ -2686,7 +2969,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "compact19",
@@ -2699,10 +2982,25 @@
           "sturdiness": 7,
           "portability": 9.5,
           "level": "Small spaces",
-          "price": 800,
+          "price": 1150,
           "notes": "Full-size top that folds completely flat for under-bed or vertical storage — unique storage footprint.",
-          "buy": [],
-          "image": null,
+          "buy": [
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/compact-table"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-compact-19-table-tennis-table"
+            }
+          ],
+          "image": {
+            "url": "https://tabletennisstore.us/cdn/shop/files/butterfly-compact-19-table-tennis-table-blue-green-top.jpg?crop=center&height=630&v=1759506728&width=1200",
+            "source": "TableTennisStore",
+            "page": "https://tabletennisstore.us/products/butterfly-compact-19-table-tennis-table"
+          },
           "videos": [
             {
               "id": "0CwRFSSkjfM",
@@ -2716,7 +3014,46 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
+        },
+        {
+          "id": "waldner25",
+          "brand": "Donic",
+          "model": "Waldner Classic 25",
+          "thickness": 25,
+          "setting": "Indoor",
+          "playback": "Yes",
+          "ittf": "Yes",
+          "sturdiness": 8.5,
+          "portability": 8,
+          "level": "Home / club",
+          "price": 1300,
+          "notes": "ITTF-approved 25mm top for well under Delhi money. German-made; each half folds and rolls on its own undercarriage.",
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/donic-waldner-classic-25-table"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/donic-waldner-classic-25-table-tennis-table"
+            },
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B00GO5XEWQ"
+            }
+          ],
+          "image": {
+            "url": "https://www.paddlepalace.com/cdn/shop/files/TDWCL-donic-waldner-25-table-1.jpg?v=1776288508",
+            "source": "Paddle Palace",
+            "page": "https://www.paddlepalace.com/products/donic-waldner-classic-25-table"
+          },
+          "videos": [],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -2824,7 +3161,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "nitjtop",
@@ -2836,9 +3173,20 @@
           "durability": 8.5,
           "consistency": 8.8,
           "level": "Training",
-          "price": 1.1,
+          "price": 0.75,
           "notes": "The training ball of choice for serious clubs — near-3-star feel at half the price.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/nittaku-j-top-clean-training-ball-40-bulk-pack-10-dozen"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/nittaku-j-top-training-40-60pcs-seam"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/nittaku-jtop-40-plus-training.jpg",
             "source": "Revspin",
@@ -2846,7 +3194,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "xsf3",
@@ -2874,7 +3222,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dhsd40",
@@ -2886,13 +3234,18 @@
           "durability": 7,
           "consistency": 9.3,
           "level": "Tournament",
-          "price": 1.9,
+          "price": 1.2,
           "notes": "The official ball of most ITTF/WTT pro events. Plays true; breaks more often than rivals.",
           "buy": [
             {
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?pid=dhs-3-star-d40p-10"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B0GQZGXB98"
             }
           ],
           "image": {
@@ -2908,7 +3261,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dhs1s",
@@ -2920,9 +3273,20 @@
           "durability": 6.5,
           "consistency": 7.8,
           "level": "Training",
-          "price": 0.6,
+          "price": 0.45,
           "notes": "Cheap multiball fodder with the DHS feel. Expect variance and breakage in the bucket.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/dhs-d40-1-120-balls-seam"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07X7N35VV"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/dhs-40-plus-1-star.jpg",
             "source": "Revspin",
@@ -2930,7 +3294,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bfa40",
@@ -2963,7 +3327,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "bfr40",
@@ -2975,9 +3339,20 @@
           "durability": 8.5,
           "consistency": 9,
           "level": "Club / tournament",
-          "price": 1.6,
+          "price": 2.5,
           "notes": "Tougher, slightly cheaper sibling of the A40+ — great club match ball.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-r40-3-star-table-tennis-ball-12-pack"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/butterfly-3-r40-ittf-ball-3pcs-box"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/butterfly-3-star-r40-plus.png",
             "source": "Revspin",
@@ -2991,7 +3366,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "dfv40",
@@ -3005,7 +3380,13 @@
           "level": "Tournament / club",
           "price": 1.3,
           "notes": "Former WTT ball with a slightly softer feel. Excellent value for sanctioned play.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/double-fish-v40-3-ittf-10-balls-seam"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/double-fish-v40-plus-3-star-wtt.jpg",
             "source": "Revspin",
@@ -3019,7 +3400,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "gewosel",
@@ -3033,7 +3414,18 @@
           "level": "Tournament / club",
           "price": 1.5,
           "notes": "German brand favourite in European leagues; consistent and competitively priced.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/gewo-ball-select-pro-40-three-star-table-tennis-ball-72-pack"
+            },
+            {
+              "name": "Amazon",
+              "region": "US / Global",
+              "url": "https://www.amazon.com/dp/B07BQQQJPQ"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/gewo-select-pro-40-plus----.jpg",
             "source": "Revspin",
@@ -3047,7 +3439,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joolaprime",
@@ -3061,7 +3453,18 @@
           "level": "Club",
           "price": 1.4,
           "notes": "JOOLA's top competition ball, common in US leagues and tournaments.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "JOOLA Official",
+              "region": "US",
+              "url": "https://joola.com/products/prime-3-star-abs-table-tennis-balls"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/joola-prime-3-seam-40-6-balls"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/joola-prime.jpg",
             "source": "Revspin",
@@ -3069,7 +3472,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joolaflash",
@@ -3091,7 +3494,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "stigaperf",
@@ -3103,9 +3506,20 @@
           "durability": 7.5,
           "consistency": 8.7,
           "level": "Club",
-          "price": 1.2,
+          "price": 1.5,
           "notes": "Accessible 3-star sold widely in retail; fine for club night, a step below Nittaku/DHS in feel.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/stiga-3-star-perform-40-ball"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/stiga-3-star-perform-40-table-tennis-balls-bulk-pack-100-count"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/balls/stiga-perform-40-plus-abs.jpg",
             "source": "Revspin",
@@ -3119,7 +3533,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "sanweiabs",
@@ -3147,7 +3561,46 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
+        },
+        {
+          "id": "dhsrs40",
+          "brand": "DHS",
+          "model": "RS40+ WTT 3-Star",
+          "stars": "3★",
+          "build": "Seamed",
+          "ittf": "Yes",
+          "durability": 6.5,
+          "consistency": 9.3,
+          "level": "Tournament",
+          "price": 2.5,
+          "notes": "DHS's newest WTT-branded match ball, made partly from recycled plastic. Very round with a tight weight spread in testing; early users say it cracks sooner than older DHS 3-stars.",
+          "buy": [
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/dhs-rs40-wtt-balls"
+            },
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/dhs-rs40-3-wtt-ittf-6-balls-seam"
+            }
+          ],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/balls/dhs-rs40-plus-wtt-3-star.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/balls/dhs-rs40-plus-wtt-3-star.html"
+          },
+          "videos": [
+            {
+              "id": "etcsNvg7S_c",
+              "title": "Сравнил DHS RS 40+ c DHS DJ40+ WTT! Мячи  из переработанного пластика!",
+              "channel": "Илья Ронин \"RONING TEAM\""
+            }
+          ],
+          "status": "active",
+          "lastReviewed": "2026-12-14"
         }
       ]
     },
@@ -3272,7 +3725,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "amicus-expert",
@@ -3312,14 +3765,14 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pp-omega",
           "brand": "Power Pong",
           "model": "Omega",
           "spinScore": 10,
-          "maxFreq": 100,
+          "maxFreq": 120,
           "drillScore": 10,
           "capacity": 110,
           "rtier": "Premium",
@@ -3331,7 +3784,7 @@
             {
               "name": "Power Pong Official",
               "region": "US / Global",
-              "url": "https://shop.powerpong.us/collections/professional-robots"
+              "url": "https://powerpong.us/product/power-pong-omega-table-tennis-robot/"
             },
             {
               "name": "Megaspin",
@@ -3339,19 +3792,14 @@
               "url": "https://www.megaspin.net/store/default.asp?pid=powerpong-omega"
             },
             {
-              "name": "Paddle Palace",
-              "region": "US",
-              "url": "https://www.paddlepalace.com/Paddle-Palace-Power-Pong-Omega-Robot/productinfo/OWVOG/"
-            },
-            {
-              "name": "Amazon",
-              "region": "US / Global",
-              "url": "https://www.amazon.com/Power-Pong-Robot-Wireless-Technology/dp/B07Z41Y74D"
-            },
-            {
               "name": "Nishohi",
               "region": "Japan / Global",
               "url": "https://www.nishohi.com/us/power-pong-omega-table-tennis-robot"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/power-pong-omega-professional-table-tennis-robot"
             }
           ],
           "image": {
@@ -3372,7 +3820,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pp-alpha",
@@ -3385,13 +3833,13 @@
           "rtier": "Premium",
           "app": "Yes",
           "level": "Advanced",
-          "price": 1300,
+          "price": 1500,
           "notes": "Most of the Omega experience at a lower price.",
           "buy": [
             {
               "name": "Power Pong Official",
               "region": "US / Global",
-              "url": "https://shop.powerpong.us/collections/professional-robots"
+              "url": "https://powerpong.us/product/power-pong-alpha-plus-table-tennis-robot/"
             },
             {
               "name": "TableTennisStore",
@@ -3412,7 +3860,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pp-delta",
@@ -3422,21 +3870,26 @@
           "maxFreq": 90,
           "drillScore": 7,
           "capacity": 100,
-          "rtier": "Mid-range",
-          "app": "Yes",
+          "rtier": "Premium",
+          "app": "No",
           "level": "Intermediate",
-          "price": 900,
-          "notes": "Cheapest route into the Power Pong 3-wheel family.",
+          "price": 1750,
+          "notes": "Omega's 3-wheel head and 8-ball drills, run from a physical control box instead of the app.",
           "buy": [
             {
               "name": "Power Pong Official",
               "region": "US / Global",
-              "url": "https://shop.powerpong.us/collections/professional-robots"
+              "url": "https://powerpong.us/product/power-pong-delta-table-tennis-robot/"
             },
             {
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/power-pong-delta-table-tennis-robot"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/paddle-palace-power-pong-delta-robot"
             }
           ],
           "image": {
@@ -3452,7 +3905,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pb-halo",
@@ -3461,11 +3914,11 @@
           "spinScore": 9,
           "maxFreq": 100,
           "drillScore": 9,
-          "capacity": 150,
+          "capacity": 250,
           "rtier": "Premium",
           "app": "Yes",
           "level": "Advanced",
-          "price": 1400,
+          "price": 1600,
           "notes": "CES 2026 floor-standing flagship; AI adapts drills to your performance.",
           "buy": [
             {
@@ -3492,20 +3945,20 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pb-omni",
           "brand": "Pongbot",
           "model": "Omni S Pro",
           "spinScore": 8,
-          "maxFreq": 95,
+          "maxFreq": 90,
           "drillScore": 8,
-          "capacity": 120,
+          "capacity": 250,
           "rtier": "Mid-range",
           "app": "Yes",
           "level": "Intermediate",
-          "price": 800,
+          "price": 1250,
           "notes": "Clamp-mount design with AI-driven rhythmic training.",
           "buy": [
             {
@@ -3527,7 +3980,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "pb-nova",
@@ -3536,11 +3989,11 @@
           "spinScore": 9,
           "maxFreq": 90,
           "drillScore": 8,
-          "capacity": 100,
+          "capacity": 150,
           "rtier": "Mid-range",
           "app": "Yes",
           "level": "Intermediate",
-          "price": 380,
+          "price": 320,
           "notes": "Fits in a backpack; 264 coach-designed drills. Widely rated best value under $400.",
           "buy": [
             {
@@ -3572,7 +4025,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "newgy-2055",
@@ -3617,7 +4070,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "newgy-1055",
@@ -3662,7 +4115,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "suz-s201",
@@ -3677,7 +4130,13 @@
           "level": "Beginner",
           "price": 250,
           "notes": "Recycling net at a budget price — long sessions without reloading.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B07PXD7JY2"
+            }
+          ],
           "image": null,
           "videos": [
             {
@@ -3687,7 +4146,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joola-v300",
@@ -3714,9 +4173,20 @@
             "source": "JOOLA Official",
             "page": "https://joola.com/products/ipong-v300-table-tennis-training-robot"
           },
-          "videos": [],
+          "videos": [
+            {
+              "id": "ShE6NyWIjvY",
+              "title": "iPong V300 Honest Review",
+              "channel": "Tony Sticks"
+            },
+            {
+              "id": "WioGMfzYCzc",
+              "title": "IPONG V300 TABLE TENNIS ROBOT | LEARN TABLE TENNIS | STREET PONGERS 🏓",
+              "channel": "Street Pongers Table Tennis"
+            }
+          ],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "joola-ipong",
@@ -3729,7 +4199,7 @@
           "rtier": "Entry",
           "app": "No",
           "level": "Beginner",
-          "price": 100,
+          "price": 195,
           "notes": "Ultra-simple and portable; needs tweaking for consistency.",
           "buy": [
             {
@@ -3745,7 +4215,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "zxmoto",
@@ -3764,7 +4234,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         },
         {
           "id": "waymark",
@@ -3779,11 +4249,17 @@
           "level": "Beginner",
           "price": 150,
           "notes": "~200-ball recycling system and 2-year warranty at an entry price.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Amazon",
+              "region": "US",
+              "url": "https://www.amazon.com/dp/B0CKSHFHVD"
+            }
+          ],
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-07-01"
+          "lastReviewed": "2026-12-14"
         }
       ]
     }
