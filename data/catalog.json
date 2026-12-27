@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-14",
+    "updated": "2026-12-23",
     "currency": "USD"
   },
   "categories": {
@@ -96,7 +96,7 @@
           "speed": 9.3,
           "spin": 9.5,
           "control": 8.5,
-          "durability": 6.8,
+          "durability": 7.1,
           "hardness": "Medium-hard (36°)",
           "throw": "High",
           "side": "Both",
@@ -148,7 +148,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dig05",
@@ -158,7 +158,7 @@
           "speed": 9.3,
           "spin": 9.6,
           "control": 8.8,
-          "durability": 7.8,
+          "durability": 8.1,
           "hardness": "Hard (40°)",
           "throw": "High",
           "side": "Both",
@@ -195,7 +195,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dig09c",
@@ -252,7 +252,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "zyre03",
@@ -299,14 +299,14 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "gla09c",
           "brand": "Butterfly",
           "model": "Glayzer 09C",
           "type": "Hybrid",
-          "speed": 8.7,
+          "speed": 8.5,
           "spin": 9.2,
           "control": 9,
           "durability": 7.5,
@@ -361,7 +361,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "rozena",
@@ -383,6 +383,11 @@
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?pid=b-rozena"
+            },
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/rozena-rubber"
             }
           ],
           "image": {
@@ -403,7 +408,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "mxp",
@@ -413,7 +418,7 @@
           "speed": 9.4,
           "spin": 9.2,
           "control": 8.6,
-          "durability": 6.5,
+          "durability": 6.7,
           "hardness": "Medium-hard (47.5° ESN)",
           "throw": "Medium-high",
           "side": "Both",
@@ -460,7 +465,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "k3",
@@ -470,7 +475,7 @@
           "speed": 9,
           "spin": 9.6,
           "control": 8.7,
-          "durability": 8,
+          "durability": 7.7,
           "hardness": "Hard (53°)",
           "throw": "Medium",
           "side": "Forehand",
@@ -517,7 +522,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "h3neo",
@@ -547,9 +552,9 @@
             }
           ],
           "image": {
-            "url": "https://revspin.net/assets/table-tennis-images/rubbers/dhs-hurricane-3.jpg",
+            "url": "https://revspin.net/assets/table-tennis-images/rubbers/dhs-neo-hurricane-3.jpg",
             "source": "Revspin",
-            "page": "https://revspin.net/rubber/dhs-hurricane-3.html"
+            "page": "https://revspin.net/rubber/dhs-neo-hurricane-3.html"
           },
           "videos": [
             {
@@ -564,7 +569,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "h3com",
@@ -594,9 +599,9 @@
             }
           ],
           "image": {
-            "url": "https://revspin.net/assets/table-tennis-images/rubbers/dhs-hurricane-3-provincial.jpg",
+            "url": "https://revspin.net/assets/table-tennis-images/rubbers/dhs-hurricane-3.jpg",
             "source": "Revspin",
-            "page": "https://revspin.net/rubber/dhs-hurricane-3-provincial.html"
+            "page": "https://revspin.net/rubber/dhs-hurricane-3.html"
           },
           "videos": [
             {
@@ -611,7 +616,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "om8pro",
@@ -653,7 +658,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "vegaeu",
@@ -705,7 +710,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "rakza7",
@@ -757,7 +762,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "rakzaz",
@@ -799,7 +804,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "fastg1",
@@ -846,7 +851,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "bfm1",
@@ -856,7 +861,7 @@
           "speed": 9.2,
           "spin": 9.2,
           "control": 8.5,
-          "durability": 6.5,
+          "durability": 6.8,
           "hardness": "Medium-hard (47.5°)",
           "throw": "High",
           "side": "Both",
@@ -903,7 +908,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dnaxh",
@@ -960,7 +965,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "gearhyper",
@@ -1002,7 +1007,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "bigdipper",
@@ -1019,7 +1024,13 @@
           "level": "Intermediate",
           "price": 22,
           "notes": "Tacky topsheet with a pre-tuned springy sponge — Chinese spin with usable catapult, at a bargain price.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/yinhe-big-dipper-5-39"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/rubbers/yinhe-big-dipper-5.jpg",
             "source": "Revspin",
@@ -1038,7 +1049,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dynagr",
@@ -1080,7 +1091,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "rasr37",
@@ -1127,7 +1138,54 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
+        },
+        {
+          "id": "ten64",
+          "brand": "Butterfly",
+          "model": "Tenergy 64",
+          "type": "Tensor",
+          "speed": 9.3,
+          "spin": 8.8,
+          "control": 8.5,
+          "durability": 7.5,
+          "hardness": "Medium-hard (36°)",
+          "throw": "Medium",
+          "side": "Both",
+          "level": "Advanced",
+          "price": 80,
+          "notes": "The fast, flatter Tenergy: same 36° sponge as the 05 but a lower arc and less spin. Suits counter-hitting and mid-distance topspin; loopers who live on heavy spin should stay with the 05.",
+          "buy": [
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/tenergy-64"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-tenergy-64"
+            },
+            {
+              "name": "Paddle Palace",
+              "region": "US",
+              "url": "https://www.paddlepalace.com/products/butterfly-tenergy-64-rubber"
+            }
+          ],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/rubbers/butterfly-tenergy-64.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/rubber/butterfly-tenergy-64.html"
+          },
+          "videos": [
+            {
+              "id": "VxYekMquopY",
+              "title": "Butterfly Product Validation - Tenergy 64",
+              "channel": "Butterfly North America and Latin America"
+            }
+          ],
+          "status": "active",
+          "lastReviewed": "2026-12-23"
         }
       ]
     },
@@ -1254,7 +1312,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "tballc",
@@ -1309,7 +1367,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "zjalc",
@@ -1318,12 +1376,12 @@
           "comp": "ALC (outer)",
           "plies": "5+2",
           "speed": 9.1,
-          "control": 8.5,
+          "control": 8.8,
           "weight": "~88 g",
           "cls": "OFF",
           "level": "Advanced",
           "price": 180,
-          "notes": "Same family as Viscaria with a marginally larger head. Punchy and direct.",
+          "notes": "Same family as Viscaria with a marginally larger head. Punchy and direct. Discontinued: gone from Butterfly's US shop and big sellers; the Fan Zhendong ALC and Viscaria are the closest current blades.",
           "buy": [],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/butterfly-zhang-jike-alc.jpg",
@@ -1342,8 +1400,8 @@
               "channel": "Table tennis teaching channel"
             }
           ],
-          "status": "active",
-          "lastReviewed": "2026-12-14"
+          "status": "discontinued",
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "innerforce",
@@ -1358,7 +1416,13 @@
           "level": "Intermediate",
           "price": 170,
           "notes": "Carbon buried under thicker outer wood — wood-like feel with carbon backup on big swings.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/innerforce-layer-alc"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/butterfly-innerforce-layer-alc.jpg",
             "source": "Revspin",
@@ -1377,7 +1441,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "harimoto",
@@ -1397,6 +1461,11 @@
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?pid=b-harimoto-if-alc&ar=1&rs=u"
+            },
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/harimoto-innerforce-alc-blade-7809p"
             }
           ],
           "image": {
@@ -1412,7 +1481,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "primorac",
@@ -1427,7 +1496,18 @@
           "level": "Intermediate",
           "price": 75,
           "notes": "Legendary 5-ply that keeps the ball on the racket longer for feel and control.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/primorac-fl"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-primorac-all-wood-table-tennis-blade-flare"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/butterfly-primorac.jpg",
             "source": "Revspin",
@@ -1441,7 +1521,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "korbel",
@@ -1461,6 +1541,11 @@
               "name": "Megaspin",
               "region": "US / Global",
               "url": "https://www.megaspin.net/store/product-reviews.asp?ar=1&pid=b-pkorbel&rs=u"
+            },
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/petr-korbel-blades"
             }
           ],
           "image": {
@@ -1476,7 +1561,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "clipper",
@@ -1516,7 +1601,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "allround",
@@ -1525,17 +1610,22 @@
           "comp": "All-wood",
           "plies": "5",
           "speed": 6.8,
-          "control": 9.5,
+          "control": 9.2,
           "weight": "~80 g",
           "cls": "ALL",
           "level": "Beginner",
-          "price": 45,
+          "price": 55,
           "notes": "The learning blade. Slow enough to build strokes properly; a rite of passage since 1976.",
           "buy": [
             {
               "name": "TableTennis11",
               "region": "EU / Global",
               "url": "https://tabletennis11.com/en/stiga-allround-classic"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/stiga-allround-classic-shakehand-blade"
             }
           ],
           "image": {
@@ -1551,7 +1641,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "infinity",
@@ -1566,7 +1656,18 @@
           "level": "Intermediate",
           "price": 100,
           "notes": "Hand-selected veneers with surprising speed for all-wood.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/stiga-infinity-vps-v"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/stiga-infinity-vps-v-shakehand-table-tennis-blade"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/stiga-eternity-vps-v.jpg",
             "source": "Revspin",
@@ -1585,7 +1686,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "cybershape",
@@ -1600,7 +1701,13 @@
           "level": "Advanced",
           "price": 250,
           "notes": "The hexagonal head made famous by Moregard. Bigger sweet spot up top; polarising but proven at world level.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/stiga-cybershape-carbon"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/stiga-cybershape-carbon.jpg",
             "source": "Revspin",
@@ -1619,7 +1726,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "violin",
@@ -1634,7 +1741,13 @@
           "level": "Advanced",
           "price": 150,
           "notes": "Built with string-instrument techniques in Japan. Exquisite feel; a connoisseur's blade.",
-          "buy": [],
+          "buy": [
+            {
+              "name": "TableTennis11",
+              "region": "EU / Global",
+              "url": "https://tabletennis11.com/en/nittaku-violin"
+            }
+          ],
           "image": {
             "url": "https://revspin.net/assets/table-tennis-images/blades/nittaku-violin.jpg",
             "source": "Revspin",
@@ -1648,7 +1761,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "acoustic",
@@ -1688,7 +1801,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "malin",
@@ -1733,7 +1846,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "swextra",
@@ -1746,7 +1859,7 @@
           "weight": "~85 g",
           "cls": "ALL+",
           "level": "Beginner",
-          "price": 35,
+          "price": 55,
           "notes": "Soft, controlled classic that pairs beautifully with tacky or all-round rubbers.",
           "buy": [
             {
@@ -1778,7 +1891,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "hl5",
@@ -1787,7 +1900,7 @@
           "comp": "ALC (outer)",
           "plies": "5+2",
           "speed": 9.3,
-          "control": 8.3,
+          "control": 8.6,
           "weight": "~90 g",
           "cls": "OFF+",
           "level": "Advanced",
@@ -1828,7 +1941,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "ashwood",
@@ -1880,7 +1993,7 @@
             }
           ],
           "status": "discontinued",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "mythcarbon",
@@ -1919,7 +2032,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "h301",
@@ -1959,7 +2072,52 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
+        },
+        {
+          "id": "fzdalc",
+          "brand": "Butterfly",
+          "model": "Fan Zhendong ALC",
+          "comp": "ALC (outer)",
+          "plies": "5+2",
+          "speed": 9.0,
+          "control": 8.7,
+          "weight": "~87 g",
+          "cls": "OFF",
+          "level": "Advanced",
+          "price": 185,
+          "notes": "Fan Zhendong's signature blade, built on the Viscaria's ply structure with its own handle and finish. The closest current replacement for the discontinued Zhang Jike ALC.",
+          "buy": [
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/Fan-Zhendong-ALC-1260"
+            },
+            {
+              "name": "TableTennisStore",
+              "region": "US",
+              "url": "https://tabletennisstore.us/products/butterfly-fan-zhendong-alc-table-tennis-blade"
+            }
+          ],
+          "image": {
+            "url": "https://revspin.net/assets/table-tennis-images/blades/butterfly-fan-zhendong-alc.jpg",
+            "source": "Revspin",
+            "page": "https://revspin.net/blade/butterfly-fan-zhendong-alc.html"
+          },
+          "videos": [
+            {
+              "id": "PZt-TiWME0Y",
+              "title": "Fan Zhendong ALC Blade Review | With João Geraldo",
+              "channel": "TableTennisDaily"
+            },
+            {
+              "id": "0JPsXEaQzlg",
+              "title": "Fan Zhendong ALC Review 樊振东ALC评测 【中文字幕】",
+              "channel": "TT Passion"
+            }
+          ],
+          "status": "active",
+          "lastReviewed": "2026-12-23"
         }
       ]
     },
@@ -2048,7 +2206,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "paliomas",
@@ -2080,7 +2238,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "palioleg",
@@ -2112,7 +2270,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "stigaproc",
@@ -2123,7 +2281,7 @@
           "control": 8,
           "ittf": "Yes",
           "level": "Intermediate",
-          "price": 60,
+          "price": 80,
           "notes": "Carbon-ply crowd-pleaser. Very fast for a pre-made — fun, but unforgiving for new players.",
           "buy": [
             {
@@ -2150,7 +2308,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "stigaevo",
@@ -2161,7 +2319,7 @@
           "control": 8.5,
           "ittf": "Yes",
           "level": "Beginner",
-          "price": 45,
+          "price": 70,
           "notes": "Best-selling all-round performance bat in the US; lighter and more controlled than the Pro Carbon.",
           "buy": [
             {
@@ -2193,7 +2351,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "tbcf2000",
@@ -2225,7 +2383,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "jet200",
@@ -2258,7 +2416,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "jet400",
@@ -2275,7 +2433,7 @@
           "image": null,
           "videos": [],
           "status": "discontinued",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "jet600",
@@ -2307,7 +2465,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "jet800",
@@ -2345,7 +2503,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "joolainf",
@@ -2383,7 +2541,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "eastallr",
@@ -2415,7 +2573,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         }
       ]
     },
@@ -2539,7 +2697,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "europa25",
@@ -2559,6 +2717,11 @@
               "name": "TableTennisStore",
               "region": "US",
               "url": "https://tabletennisstore.us/products/butterfly-europa-25-stationary-table-tennis-table"
+            },
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/europa-25-stationary-table"
             }
           ],
           "image": {
@@ -2579,7 +2742,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "playback19",
@@ -2604,6 +2767,11 @@
               "name": "Amazon",
               "region": "US",
               "url": "https://www.amazon.com/dp/B000JFKH04"
+            },
+            {
+              "name": "Butterfly Official",
+              "region": "US",
+              "url": "https://shop.butterflyonline.com/playback-rollaway"
             }
           ],
           "image": {
@@ -2613,7 +2781,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "inside15",
@@ -2644,7 +2812,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "tour2500",
@@ -2679,7 +2847,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "novadx",
@@ -2714,7 +2882,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "advantage",
@@ -2754,7 +2922,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "eliteroller",
@@ -2773,7 +2941,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "spacesaver",
@@ -2807,7 +2975,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "c500m",
@@ -2847,7 +3015,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "c700x",
@@ -2881,7 +3049,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "delhi25",
@@ -2915,7 +3083,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "kettler10",
@@ -2950,7 +3118,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "myt7",
@@ -2969,7 +3137,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "compact19",
@@ -3014,7 +3182,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "waldner25",
@@ -3053,7 +3221,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         }
       ]
     },
@@ -3161,7 +3329,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "nitjtop",
@@ -3194,7 +3362,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "xsf3",
@@ -3222,7 +3390,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dhsd40",
@@ -3261,7 +3429,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dhs1s",
@@ -3294,7 +3462,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "bfa40",
@@ -3327,7 +3495,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "bfr40",
@@ -3366,7 +3534,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "dfv40",
@@ -3400,7 +3568,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "gewosel",
@@ -3439,7 +3607,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "joolaprime",
@@ -3472,7 +3640,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "joolaflash",
@@ -3494,7 +3662,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "stigaperf",
@@ -3533,7 +3701,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "sanweiabs",
@@ -3600,7 +3768,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         }
       ]
     },
@@ -3725,7 +3893,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "amicus-expert",
@@ -3765,7 +3933,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "pp-omega",
@@ -3820,7 +3988,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "pp-alpha",
@@ -3860,7 +4028,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "pp-delta",
@@ -3905,7 +4073,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "pb-halo",
@@ -3945,7 +4113,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "pb-omni",
@@ -3980,7 +4148,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "pb-nova",
@@ -4025,7 +4193,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "newgy-2055",
@@ -4070,7 +4238,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "newgy-1055",
@@ -4115,7 +4283,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "suz-s201",
@@ -4146,7 +4314,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "joola-v300",
@@ -4186,7 +4354,7 @@
             }
           ],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "joola-ipong",
@@ -4215,7 +4383,7 @@
           },
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "zxmoto",
@@ -4234,7 +4402,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         },
         {
           "id": "waymark",
@@ -4259,7 +4427,7 @@
           "image": null,
           "videos": [],
           "status": "active",
-          "lastReviewed": "2026-12-14"
+          "lastReviewed": "2026-12-23"
         }
       ]
     }
