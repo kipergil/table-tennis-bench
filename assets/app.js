@@ -158,17 +158,17 @@ createApp({
     function closeDetail() { detailItem.value = null; playing.value = null; syncHash(); }
     function playVideo(v) {
       playing.value = v.id;
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'review_video_play', video_id: v.id, product_id: detailItem.value && detailItem.value.id });
+      trackEvent('review_video_play', { video_id: v.id, product_id: detailItem.value && detailItem.value.id });
     }
     async function copyLink() {
       try { await navigator.clipboard.writeText(location.href); copied.value = true; setTimeout(() => { copied.value = false; }, 1800); } catch (e) { /* clipboard blocked */ }
     }
     function buildLink(link, product) { return utm(link.url, link, product, activeCat.value); }
+    function trackEvent(name, data) {
+      try { if (window.umami) window.umami.track(name, data); } catch (e) { /* analytics is optional */ }
+    }
     function trackClick(link, product) {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: 'affiliate_click',
+      trackEvent('affiliate_click', {
         retailer: link.name,
         product_id: product.id,
         product_name: product.brand + ' ' + product.model,
